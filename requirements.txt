@@ -1,0 +1,20 @@
+# Core (economics, simulations, plots)
+numpy
+matplotlib
+openpyxl
+scipy
+# Circuit diagrams to PNG/PDF (also run: playwright install chromium)
+playwright
+# CAD (2D DXF/PDF and 3D STEP/STL)
+ezdxf
+cadquery
+vtk
+# GIS (map layers, video)
+pandas
+geopandas
+shapely
+pyproj
+pyogrio
+requests
+imageio
+imageio-ffmpeg

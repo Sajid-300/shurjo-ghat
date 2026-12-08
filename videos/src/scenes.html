@@ -1,0 +1,132 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#F6F8F5}svg{display:block}text{font-family:Inter,"Helvetica Neue",Arial,sans-serif}</style></head>
+<body><div id="root"></div>
+<script src="../../tests/js_vs_python/lab_core.js"></script>
+<script>
+const W=960,H=540,INK='#15212B',SOFT='#5b6b78',GREEN='#0E5A35',AMBER='#E3A92E',TEAL='#1F6F78',RED='#c0272d',LINE='#d5ddd8',TINT='#E6EFE9';
+const f1=(x,d)=>Number(x).toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+const clock=h=>{h=((h%24)+24)%24;let hh=Math.floor(h),mm=Math.round((h-hh)*60);if(mm===60){hh=(hh+1)%24;mm=0}return String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0')};
+const ease=x=>Math.max(0,Math.min(1,x));
+function frame(title,sub,body,caption,prog,right){
+  const cap=(Array.isArray(caption)?caption:[caption]);
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="#F6F8F5"/>
+  <rect x="0" y="0" width="${W}" height="8" fill="${GREEN}"/>
+  <text x="32" y="44" font-size="26" font-weight="700" fill="${GREEN}">${title}</text>
+  <text x="32" y="68" font-size="15" fill="${SOFT}">${sub}</text>
+  ${right||''}${body}
+  <rect x="24" y="446" width="${W-48}" height="76" rx="14" fill="#fff" stroke="${LINE}"/>
+  ${cap.map((t,i)=>`<text x="44" y="${cap.length>1?475+i*27:491}" font-size="22" font-weight="${i?500:600}" fill="${INK}">${t}</text>`).join('')}
+  <rect x="0" y="${H-6}" width="${W}" height="6" fill="${LINE}"/><rect x="0" y="${H-6}" width="${W*prog}" height="6" fill="${AMBER}"/>
+  <text x="${W-32}" y="${H-14}" font-size="11" text-anchor="end" fill="${SOFT}"></text></svg>`;
+}
+function axes(x0,y0,w,h,xmin,xmax,ymin,ymax,xt,yt,fx,fy){
+  const sx=v=>x0+(v-xmin)/(xmax-xmin)*w, sy=v=>y0+h-(v-ymin)/(ymax-ymin)*h; let s='';
+  xt.forEach(t=>{s+=`<line x1="${sx(t)}" x2="${sx(t)}" y1="${y0}" y2="${y0+h}" stroke="${LINE}"/><text x="${sx(t)}" y="${y0+h+16}" font-size="12" text-anchor="middle" fill="${SOFT}">${fx(t)}</text>`});
+  yt.forEach(t=>{s+=`<line x1="${x0}" x2="${x0+w}" y1="${sy(t)}" y2="${sy(t)}" stroke="${LINE}"/><text x="${x0-8}" y="${sy(t)+4}" font-size="12" text-anchor="end" fill="${SOFT}">${fy(t)}</text>`});
+  return {s,sx,sy};
+}
+const path=(pts,sx,sy)=>pts.map((p,i)=>(i?'L':'M')+sx(p[0]).toFixed(1)+','+sy(p[1]).toFixed(1)).join('');
+
+/* ---------- scene 1: a day of pack flow ---------- */
+const PK=SG.summarisePacks(SG.simulatePacks({}),{depart:6.5}), PD=PK.d, PN=PD.length;
+const px=r=>(r.clock-23+24)%24;
+const EV=[[0,'23:00  Chargers may start. Charging is allowed only from 23:00 to 17:00.'],[5,'05:00  Night fishing boats come back and hand in their empty packs.'],[6.5,'06:30  Every boat leaves with a charged pack.'],[12,'12:00  Ferries swap their packs at the shop.'],[16,'16:00  Night boats collect charged packs.'],[18,'18:00  Day boats return. Their packs wait for the cheap hours.']];
+function sceneA(p){
+  const hold=0.88, a=ease(p/hold), idx=Math.min(PN-1,Math.round(a*(PN-1))), r=PD[idx], hrs=px(r);
+  const cx0=80,cw=850, A=axes(cx0,100,cw,144,0,24,0,34,[0,3,6,9,12,15,18,21,24],[0,10,20,30],t=>clock(23+t),t=>t);
+  const B=axes(cx0,296,cw,96,0,24,0,20,[0,3,6,9,12,15,18,21,24],[0,5,10,15,20],t=>clock(23+t),t=>t);
+  let s=`<text x="${cx0}" y="94" font-size="13" font-weight="600" fill="${INK}">Packs at the shop</text><text x="${cx0}" y="290" font-size="13" font-weight="600" fill="${INK}">Charger load (kW)</text>`;
+  const pb=(17-23+24)%24; // peak band 17:00-23:00 -> x 18..24
+  s+=`<rect x="${A.sx(18)}" y="100" width="${A.sx(24)-A.sx(18)}" height="144" fill="${AMBER}" opacity=".16"/><rect x="${B.sx(18)}" y="296" width="${B.sx(24)-B.sx(18)}" height="96" fill="${AMBER}" opacity=".16"/><text x="${A.sx(21)}" y="118" font-size="12" text-anchor="middle" fill="#7a5200" font-weight="600">evening peak: no charging</text>`;
+  s+=A.s+B.s;
+  const upto=PD.slice(0,idx+1);
+  [['charged',GREEN,''],['empty',RED,''],['charging',TEAL,'6 4']].forEach(([k,c,d])=>{s+=`<path d="${path(upto.map(q=>[px(q),q[k]]),A.sx,A.sy)}" fill="none" stroke="${c}" stroke-width="3" ${d?`stroke-dasharray="${d}"`:''}/>`});
+  s+=`<path d="${path(upto.map(q=>[px(q),q.charger_draw_kw]),B.sx,B.sy)}L${B.sx(px(r))},${B.sy(0)}L${B.sx(0)},${B.sy(0)}Z" fill="${TEAL}" opacity=".25"/><path d="${path(upto.map(q=>[px(q),q.charger_draw_kw]),B.sx,B.sy)}" fill="none" stroke="${TEAL}" stroke-width="3"/>`;
+  s+=`<line x1="${cx0}" x2="${cx0+cw}" y1="${B.sy(15)}" y2="${B.sy(15)}" stroke="${RED}" stroke-dasharray="6 4" stroke-width="1.6"/><text x="${cx0+cw-4}" y="${B.sy(15)-5}" font-size="12" text-anchor="end" fill="${RED}">15 kW sanctioned load</text>`;
+  s+=`<line x1="${A.sx(hrs)}" x2="${A.sx(hrs)}" y1="100" y2="392" stroke="${INK}" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+  // legend
+  [['charged',GREEN],['empty',RED],['charging now',TEAL]].forEach(([n,c],i)=>{s+=`<rect x="${230+i*128}" y="86" width="16" height="4" fill="${c}"/><text x="${252+i*128}" y="92" font-size="12" fill="${SOFT}">${n}</text>`});
+  const right=`<text x="${W-32}" y="48" font-size="38" font-weight="700" text-anchor="end" fill="${INK}">${clock(r.clock)}</text><text x="${W-32}" y="68" font-size="15" text-anchor="end" fill="${SOFT}">charged ${r.charged} · empty ${r.empty} · charging ${r.charging} · ${f1(r.charger_draw_kw,1)} kW</text>`;
+  let cap; if(p>=hold){const S=PK;cap=['All checks pass. '+S.charged_before_departure+' charged packs at 06:30 (18 needed), ≤'+S.peak_chargers+' chargers at once,','peak load '+f1(S.peak_shop_kw,1)+' kW of 15, '+f1(S.peak_hour_charging_h,1)+' h of charging in the evening peak.']}
+  else{let e=EV[0][1];for(const [h,t] of EV) if(hrs>=((h-23+24)%24)) e=t; cap=splitCap(e)}
+  return frame('A day at the charging shop','Pack flow model · 28 packs in use + 6 spare · 11 of 20 chargers at once',s,cap,p,right);
+}
+function splitCap(t){return t.length>66?[t.slice(0,t.lastIndexOf(' ',66)),t.slice(t.lastIndexOf(' ',66)+1)]:t}
+
+/* ---------- scene 2: roof shadow ---------- */
+const LAT=22.36, DEC=SG.declination(355), MODL=2.382, TILT=15;
+const geo=h=>SG.rowGeometry(TILT,(h-12)*15,{lat:LAT,decl:DEC,mod_l:MODL,n_rows:2});
+let DESIGN=0;for(let h=9;h<=15.001;h+=.25)DESIGN=Math.max(DESIGN,geo(h).gap_mm);
+const G0=geo(9);
+function sceneB(p){
+  const hold=0.86,a=ease(p/hold),h=7+10*a,g=geo(h),pitch=G0.pitch_mm,foot=g.footprint_mm;
+  const x0=70,gy=272,sc=0.135; let s=`<defs><clipPath id="c"><rect x="24" y="90" width="${W-48}" height="190"/></clipPath></defs><rect x="24" y="90" width="${W-48}" height="190" rx="12" fill="#fff" stroke="${LINE}"/>`;
+  s+=`<g clip-path="url(#c)"><line x1="24" x2="${W-24}" y1="${gy}" y2="${gy}" stroke="${SOFT}" stroke-width="2"/>`;
+  for(let k=0;k<2;k++){const lx=x0+k*pitch*sc,hx=lx+foot*sc,hy=gy-g.rise_mm*sc;s+=`<line x1="${lx}" y1="${gy}" x2="${hx}" y2="${hy}" stroke="#2f58a8" stroke-width="10" stroke-linecap="round"/><line x1="${hx}" y1="${hy}" x2="${hx}" y2="${gy}" stroke="${SOFT}" stroke-width="2"/>`}
+  const up=g.alt>0&&g.gap_mm>0;let status='';
+  if(up){const tx=x0+foot*sc,ty=gy-g.rise_mm*sc,gx=tx+g.gap_mm*sc,dx=gx-tx,dy=gy-ty,len=Math.hypot(dx,dy),Lr=Math.min(150,(ty-100)/(dy/len),(tx-50)/(dx/len)),sxn=tx-dx/len*Lr,syn=ty-dy/len*Lr,bx=x0+pitch*sc;
+    const hit=g.gap_mm>DESIGN+1;
+    s+=`<rect x="${tx}" y="${gy-4}" width="${Math.min(gx,W)-tx}" height="8" fill="${hit?RED:INK}" opacity=".5"/><line x1="${tx}" y1="${ty}" x2="${gx}" y2="${gy}" stroke="${AMBER}" stroke-width="2.4" stroke-dasharray="7 5"/><line x1="${sxn}" y1="${syn}" x2="${tx}" y2="${ty}" stroke="${AMBER}" stroke-width="2.4"/><circle cx="${sxn}" cy="${syn}" r="15" fill="${AMBER}" stroke="#7a5200" stroke-width="2"/>`;
+    status=hit?`shadow reaches the back row (outside the design window)`:`shadow clears the back row`;
+    s+=`<text x="${(tx+Math.min(gx,bx))/2}" y="${gy+22}" font-size="13" text-anchor="middle" fill="${INK}" font-weight="600"></text>`;
+  } else status='sun below the horizon';
+  s+=`</g><text x="40" y="112" font-size="13" fill="${SOFT}">south</text><text x="${W-40}" y="112" font-size="13" fill="${SOFT}" text-anchor="end">north</text><text x="${x0+foot*sc/2+4}" y="${gy-g.rise_mm*sc/2-12}" font-size="13" fill="#2f58a8" font-weight="600">15° tilt</text>`;
+  // curve
+  const C=axes(100,318,830,86,7,17,0,2000,[7,9,11,13,15,17],[0,1000,2000],t=>clock(t),t=>t);
+  s+=`<rect x="${C.sx(9)}" y="318" width="${C.sx(15)-C.sx(9)}" height="86" fill="${GREEN}" opacity=".10"/><text x="${C.sx(12)}" y="333" font-size="12" text-anchor="middle" fill="${GREEN}" font-weight="600">design window 09:00 to 15:00</text>`+C.s;
+  const pts=[];for(let q=7;q<=17.001;q+=.1){const gg=geo(q);pts.push([q,gg.gap_mm>0?Math.min(2000,gg.gap_mm):null])}
+  s+=`<path d="${pts.filter(x=>x[1]!==null).map((x,i)=>(i?'L':'M')+C.sx(x[0])+','+C.sy(x[1])).join('')}" fill="none" stroke="${GREEN}" stroke-width="2.6"/>`;
+  s+=`<line x1="${C.sx(7)}" x2="${C.sx(17)}" y1="${C.sy(DESIGN)}" y2="${C.sy(DESIGN)}" stroke="${RED}" stroke-dasharray="6 4"/><text x="${C.sx(7)+6}" y="${C.sy(DESIGN)-5}" font-size="12" fill="${RED}">gap we build: ${f1(DESIGN,0)} mm</text>`;
+  if(up)s+=`<circle cx="${C.sx(h)}" cy="${C.sy(Math.min(2000,g.gap_mm))}" r="6" fill="${AMBER}" stroke="${INK}" stroke-width="1.5"/>`;
+  s+=`<text x="40" y="364" font-size="12" fill="${SOFT}" transform="rotate(-90 40 364)" text-anchor="middle">shadow length (mm)</text>`;
+  const right=`<text x="${W-32}" y="48" font-size="38" font-weight="700" text-anchor="end" fill="${INK}">${clock(h)}</text><text x="${W-32}" y="68" font-size="15" text-anchor="end" fill="${SOFT}">21 Dec · sun ${f1(Math.max(0,g.alt),1)}° high · shadow ${up?f1(g.gap_mm,0)+' mm':'none'}</text>`;
+  let cap;
+  if(p>=hold)cap=['Result: rows built '+f1(DESIGN,0)+' mm apart ('+f1(G0.pitch_mm/1000,2)+' m pitch). No shading from 09:00 to 15:00','on the worst day of the year. Two rows need '+f1(G0.depth_mm/1000,2)+' m of roof depth.'];
+  else if(h<9)cap=['21 December at Hajirhat: the lowest sun of the year. If the rows clear this day,','they clear every other day. Early shadows are long; we design for 09:00 to 15:00.'];
+  else if(h<9.6)cap=['09:00 is the design hour. The sun is '+f1(G0.alt,1)+'° high and the shadow is '+f1(G0.gap_mm,0)+' mm.','That sets the gap between the rows.'];
+  else if(h<14.4)cap=['Towards noon the shadow shortens to '+f1(geo(12).gap_mm,0)+' mm. The 09:00 and 15:00 shadows','are the worst case in the window, so the gap is built for them.'];
+  else if(h<15.4)cap=['15:00: the shadow is back to '+f1(geo(15).gap_mm,0)+' mm, the same as 09:00.','The sun path is symmetric around solar noon.'];
+  else cap=['Late afternoon: long shadows again, but this is outside the 09:00 to 15:00 window.','Output is low then, so the extra roof depth would not pay.'];
+  return frame('Roof rows: spacing against the winter sun','Plain geometry · latitude '+LAT+'° N · 15° tilt · LONGi LR7-72HTH-615M modules',s,cap,p,right);
+}
+
+/* ---------- scene 3: a tidal day ---------- */
+const B=SG.BOAT, VE=9, VD=12, ROUTE=36, LEG=18, CAP=B.DAY_ENERGY_CAP, PE=SG.batteryKw(VE), DL=B.DIESEL_L_PER_KW*SG.batteryKw(VD);
+function traj(c){
+  const dt=0.004,out=[];let t=0,d=0,soc=CAP,diesel=0,mode='elec';
+  while(d<ROUTE-1e-9&&t<20){
+    const leg1=d<LEG; if(mode==='elec'&&soc<=1e-9)mode='diesel';
+    const v=(mode==='elec'?VE:VD)+(leg1?-c:c);
+    let step=Math.min(dt,(ROUTE-d)/v); d+=v*step; t+=step;
+    if(mode==='elec'){soc=Math.max(0,soc-PE*step)}else diesel+=DL*step;
+    out.push({t,d,soc,diesel,mode,leg1:d<=LEG});
+  }
+  return out;
+}
+const TR={2:traj(2),5:traj(5)}, TD={2:SG.tidalDay(2,{}),5:SG.tidalDay(5,{})};
+function boatSvg(x,y,dir,diesel){return `<g transform="translate(${x},${y}) scale(${dir},1)"><path d="M-34,0 L34,0 L26,13 L-26,13 Z" fill="#6b4a2b"/><rect x="-14" y="-16" width="26" height="16" fill="#d8c3a0"/><rect x="-18" y="-22" width="34" height="6" fill="${GREEN}"/>${diesel?`<circle cx="-30" cy="-8" r="5" fill="${AMBER}"/><circle cx="-38" cy="-16" r="4" fill="#8b98a3" opacity=".7"/><circle cx="-44" cy="-25" r="3" fill="#8b98a3" opacity=".5"/>`:''}</g>`}
+function sceneC(p){
+  const T=27,sec=p*T,part=sec<12?2:5,loc=part===2?sec/9:(sec-12)/9,a=ease(loc),tr=TR[part],tot=tr[tr.length-1].t;
+  const idx=Math.min(tr.length-1,Math.round(a*(tr.length-1))),r=tr[idx],td=TD[part];
+  const rx0=90,rx1=870,sx=d=>rx1-(d<=LEG?d:2*LEG-d)/LEG*(rx1-rx0);
+  let s=`<rect x="24" y="90" width="${W-48}" height="130" rx="12" fill="#fff" stroke="${LINE}"/><rect x="24" y="168" width="${W-48}" height="46" fill="#cfe3ee" opacity=".7"/>`;
+  for(let i=0;i<9;i++){const x=70+i*100;s+=`<path d="M${x},192 h46 m-10,-6 l10,6 l-10,6" fill="none" stroke="#2b7bb9" stroke-width="2" opacity="${part===5?1:.6}" ${part===5?'stroke-width="3"':''}/>`}
+  s+=`<text x="${rx1+4}" y="112" font-size="13" text-anchor="end" fill="${SOFT}">ghat (downstream)</text><text x="${rx0-30}" y="112" font-size="13" fill="${SOFT}">turn-around, 18 km upstream</text><text x="${W/2}" y="112" font-size="13" text-anchor="middle" fill="#2b7bb9" font-weight="600">river current ${part} km/h →</text>`;
+  const bx=sx(r.d),dir=r.leg1?-1:1;
+  s+=boatSvg(bx,166,dir,r.mode==='diesel');
+  const x0=100,cw=830,Ch=axes(x0,252,cw,134,0,7,0,6,[0,1,2,3,4,5,6,7],[0,2,4,6],t=>t+' h',t=>t);
+  s+=Ch.s+`<text x="40" y="320" font-size="12" fill="${SOFT}" transform="rotate(-90 40 320)" text-anchor="middle">battery energy (kWh)</text>`;
+  s+=`<line x1="${x0}" x2="${x0+cw}" y1="${Ch.sy(CAP)}" y2="${Ch.sy(CAP)}" stroke="${SOFT}" stroke-dasharray="3 3"/><text x="${x0+cw-4}" y="${Ch.sy(CAP)-5}" font-size="12" text-anchor="end" fill="${SOFT}">full: 4.6 kWh pack + 0.95 kWh canopy solar</text>`;
+  let seg=[],segs=[];tr.slice(0,idx+1).forEach(q=>{if(!seg.length||seg[seg.length-1].mode===q.mode)seg.push(q);else{segs.push(seg);seg=[q]}});segs.push(seg);
+  segs.forEach(sg=>{s+=`<path d="${path(sg.map(q=>[q.t,q.soc]),Ch.sx,Ch.sy)}" fill="none" stroke="${sg[0].mode==='elec'?GREEN:AMBER}" stroke-width="4"/>`});
+  s+=`<line x1="${Ch.sx(r.t)}" x2="${Ch.sx(r.t)}" y1="252" y2="386" stroke="${INK}" stroke-dasharray="3 3"/><circle cx="${Ch.sx(r.t)}" cy="${Ch.sy(r.soc)}" r="6" fill="${r.mode==='elec'?GREEN:AMBER}" stroke="#fff" stroke-width="2"/>`;
+  const right=`<text x="${W-32}" y="48" font-size="30" font-weight="700" text-anchor="end" fill="${INK}">${f1(r.t,1)} h</text><text x="${W-32}" y="68" font-size="15" text-anchor="end" fill="${SOFT}">battery ${f1(r.soc,1)} kWh · diesel used ${f1(r.diesel,1)} L · ${r.mode==='elec'?'electric':'diesel back-up'}</text>`;
+  const holdStart=part===2?1:0.999; let cap;
+  if(part===2)cap=loc<1?['Normal tide, 2 km/h current: 18 km upstream, 18 km back with the current.','The boat runs on the battery at 9 km/h. The diesel engine stays off.']:['Done in '+f1(td.hybrid_h,1)+' h on '+f1(td.elec_kwh,2)+' kWh, with 0 L of diesel. The same trip on diesel alone','takes '+f1(td.diesel_only_h,1)+' h and burns '+f1(td.diesel_only_l,1)+' L. The battery trip is slower, and it costs no fuel.'];
+  else cap=loc<1?(r.mode==='diesel'?['The pack is empty. The diesel engine, which we keep, takes over for the','last part of the trip, and the boat still gets home.']:['Spring tide, 5 km/h current: the trip upstream is slow and uses more energy.','The same route now needs more than the pack holds.']):['Spring tide: '+f1(td.hybrid_diesel_l,1)+' L of diesel instead of '+f1(td.diesel_only_l,1)+' L. Still '+f1(td.replaced*100,0)+'% of the diesel replaced,','and a fisher never gets stranded. This is why the retrofit keeps the engine.'];
+  return frame('A tidal day on the river','Boat model · 36 km round trip · '+(part===2?'normal tide':'spring tide'),s,cap,p,right);
+}
+const SCENES={A:sceneA,B:sceneB,C:sceneC};
+window.draw=(n,p)=>{document.getElementById('root').innerHTML=SCENES[n](p)};
+window.chk={A:PK,C:[2,5].map(c=>({c,sim:TR[c][TR[c].length-1],td:TD[c]})),design:DESIGN};
+draw('A',0.5);
+</script></body></html>

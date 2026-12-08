@@ -1,0 +1,6 @@
+id,name,wave,role,cum_ghats,cum_boats,cum_diesel_l_yr,cum_co2_t_yr,cum_invest_tk_lakh
+G0,Hajirhat Bazar Ghat,0,pilot,1,18,12218,28,42.5
+G1,Barishal River Port area,1,candidate,2,36,24436,56,85.0
+G2,Khulna river-port area,2,candidate,3,54,36654,84,127.5
+G3,Mongla Port area,3,candidate,4,72,48872,112,170.0
+G4,Sunamganj Surma riverfront,4,candidate,5,90,61090,140,212.5

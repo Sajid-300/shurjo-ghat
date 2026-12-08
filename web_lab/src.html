@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shurjo Ghat Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, practical, community-first; a competition portfolio that reads like a field report.
+   IDEA: a river ghat at sunrise: the brand's sun-over-boat mark, deep river green and sunrise amber.
+   PICTURE: real photos (the boat, the diesel engine, the demo model, the team on stage) framed like prints.
+   COLOUR and TYPE: brand green #0E5A35, amber #E3A92E, river teal #1F6F78 on warm paper; Space Grotesk + Inter.
+   LAYOUT: full-width bands, photo + text pairs, stat rows, one table, team cards. */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5EF,#0D1A14);--card:light-dark(#FFFFFF,#14261D);--ink:light-dark(#15212B,#ECF1EC);--soft:light-dark(#4A5A63,#B5C3BA);--line:light-dark(#DCD8CC,#2A4034);--green:light-dark(#0E5A35,#5CC58E);--deep:#0B3F26;--amber:#E3A92E;--teal:light-dark(#1F6F78,#6FC3CB);--tint:light-dark(#E7F0EA,#183126)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,42px);color:var(--green)}h3{font-size:19px}
+p{margin:0;text-wrap:pretty}.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(36px,6vw,80px) max(5vw,16px)}.lead{font-size:17px;max-width:66ch;color:var(--soft);margin-top:12px}
+figure{margin:0}figure img{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px}figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:center}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.stat b{display:block;font:700 clamp(22px,2.4vw,28px)/1.15 'Space Grotesk',sans-serif;color:var(--green)}.stat span{font-size:14px;color:var(--soft)}
+.scroll{overflow-x:auto}
+@media (max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+.eng{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);margin-top:28px}
+.eng figure{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.eng figure img{height:auto;object-fit:contain;border-radius:8px;background:#fff}
+.eng figcaption{font-size:14px}.eng figcaption b{color:var(--ink)}
+.eng .wide{grid-column:1/-1}
+.zoom{cursor:zoom-in}
+dialog#lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}dialog#lb::backdrop{background:rgba(5,15,10,.82)}
+dialog#lb img{display:block;max-width:96vw;max-height:94vh;object-fit:contain;background:#fff;border-radius:8px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.facts span{background:var(--tint);border-radius:999px;padding:7px 14px;font-size:14px}
+.mapnote{margin-top:14px;font-size:14px;color:var(--soft);max-width:80ch}
+@media (max-width:760px){.eng{grid-template-columns:minmax(0,1fr)}}
+
+</style>
+<style>
+/* VIBRANT LAYER (v5): brighter palette, coloured tiles, icon badges */
+:root{--bg:light-dark(#F6F9F2,#0B1913);--green:light-dark(#068A47,#3DE08C);--deep:#06402A;--amber:#FFB000;--teal:light-dark(#0791A5,#4FD6E6);--tint:light-dark(#E2F6EA,#12352A);--coral:#FF5C4D;--violet:light-dark(#6B47F0,#A793FF);--sky:#1E88FF;--rose:#F0468C;--lime:#8BD13F;--card:light-dark(#FFFFFF,#13281E);--line:light-dark(#D3E3D6,#2A4A3A)}
+.ic{width:1.1em;height:1.1em;vertical-align:-.17em;flex:none}
+.ib{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border-radius:13px;background:var(--c,var(--green));color:#fff;box-shadow:0 6px 14px -6px var(--c,var(--green))}.ib .ic{width:24px;height:24px;vertical-align:0}
+h2.ih{display:flex;align-items:center;gap:14px}h2.ih .ib{width:clamp(42px,5vw,54px);height:clamp(42px,5vw,54px)}h2.ih .ib .ic{width:58%;height:58%}
+.band h2{background:linear-gradient(90deg,var(--green),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.impact h2{background:none;color:#fff}
+.band.alt{background:linear-gradient(180deg,var(--tint),color-mix(in srgb,var(--tint) 55%,var(--bg)))}
+h3 .ic{margin-right:6px;color:var(--c,var(--green))}h3 .ib .ic{margin-right:0;color:inherit}
+/* hero */
+.hero.band{background:linear-gradient(135deg,#03321F 0%,#087A4B 58%,#11B07A 100%)}
+header.hero .sun{opacity:1;background:radial-gradient(circle at 40% 60%,#FFE066,#FFB000 55%,#FF8A00);box-shadow:0 0 120px 20px rgba(255,176,0,.35)}
+.hero .chips span{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;display:inline-flex;gap:6px;align-items:center}.hero .chips .ic{width:15px;height:15px;color:#FFD23F}
+.hero .wrap.hstats>div{background:var(--c,#F4F7F2);color:#06261A;position:relative}
+.hero .wrap.hstats>div .ic{width:26px;height:26px;margin-bottom:6px;display:block;padding:5px;box-sizing:content-box;border-radius:10px;background:rgba(255,255,255,.6)}
+.hstats b{font-size:clamp(24px,2.7vw,34px)}
+/* nav */
+.snav a{display:inline-flex;align-items:center;gap:6px}.snav a .ic{width:15px;height:15px;color:var(--c,var(--soft))}.snav a:hover .ic,.snav a.on .ic{color:var(--c,var(--green))}
+.snav a.on{border-bottom-color:var(--c,var(--amber))}
+/* stat tiles */
+.stat{border-top:5px solid var(--c,var(--green))}.stat .ib{width:38px;height:38px;border-radius:11px;margin-bottom:8px}.stat .ib .ic{width:21px;height:21px}
+.stat b{color:var(--ink)}
+/* flow, spec, goods, stages */
+.flow .a{background:linear-gradient(135deg,#FFC531,#FFA000)}.flow .b{background:linear-gradient(135deg,#06402A,#0A8F5B)}.flow .c{background:linear-gradient(135deg,#0791A5,#1E88FF)}
+.flow b{display:flex;gap:8px;align-items:center}.flow b .ic{width:20px;height:20px}
+.spec>div:nth-child(1){border-top:5px solid var(--sky)}.spec>div:nth-child(2){border-top:5px solid var(--amber)}
+.spec h3{display:flex;align-items:center;gap:8px}
+.note b{color:#FFD23F}
+.impact{background:linear-gradient(135deg,#042C1D 0%,#08704A 60%,#0DA06E 100%)}
+.impact .big b{color:#FFD23F}
+.big>div .ic{width:28px;height:28px;padding:8px;box-sizing:content-box;border-radius:12px;background:var(--c);color:#06261A;display:block;margin-bottom:10px}
+.goods div{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07)}.goods h3{display:flex;align-items:center;gap:10px}.goods .ib{width:36px;height:36px;border-radius:10px}.goods .ib .ic{width:20px;height:20px}
+.sdg span{background:#fff;display:inline-flex;gap:6px;align-items:center}
+.stages header{display:flex;flex-direction:column;gap:2px}.stages header .ic{width:22px;height:22px;margin-bottom:4px}
+.pills span{background:color-mix(in srgb,var(--c,var(--teal)) 16%,var(--card));border:1px solid color-mix(in srgb,var(--c,var(--teal)) 40%,transparent)}
+.facts span{background:color-mix(in srgb,var(--sky) 14%,var(--card));border:1px solid color-mix(in srgb,var(--sky) 30%,transparent)}
+/* chart cards */
+.vizhead b{display:flex;align-items:center;gap:8px}.vizhead b .ib{width:30px;height:30px;border-radius:9px}.vizhead b .ib .ic{width:17px;height:17px}
+.vizcard{border-top:4px solid var(--c,var(--green))}
+/* lab tabs */
+[role=tab]{display:inline-flex;align-items:center;gap:7px}[role=tab] .ic{width:16px;height:16px}
+[role=tab][aria-selected=true]{background:linear-gradient(135deg,#068A47,#0791A5)!important;color:#fff!important;border-color:transparent!important}
+.team>div{border-top:5px solid var(--c,var(--green))}
+.team>div:nth-child(1){--c:var(--coral)}.team>div:nth-child(2){--c:var(--violet)}.team>div:nth-child(3){--c:var(--sky)}
+.vids b{display:flex;align-items:center;gap:8px}.vids b .ic{width:18px;height:18px;color:var(--rose)}
+</style>
+</head>
+<body>
+{{SPRITE}}
+
+<style>
+.hero{background:var(--deep);color:#F4F7F2;position:relative;overflow:hidden}
+.hero .sun{position:absolute;right:-12vw;top:-14vw;width:42vw;height:42vw;max-width:560px;max-height:560px;border-radius:50%;background:radial-gradient(circle at 40% 60%,#F3C45A,#E3A92E 60%,#C98A16);opacity:.95}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center}
+.brand{display:flex;align-items:center;gap:14px}.brand img{width:76px;height:76px;border-radius:14px;background:#fff;padding:4px;object-fit:contain}
+.brand small{display:block;font-size:13px;color:#BFD6C8}
+.hero h1{font-size:clamp(52px,8vw,96px);margin-top:28px;letter-spacing:-.02em}
+.hero .tag{font-size:clamp(18px,2vw,22px);margin-top:16px;color:#E2ECE5;max-width:30ch}
+.hero .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.hero .chips span{border:1px solid #3E7356;border-radius:999px;padding:6px 12px;font-size:13px;color:#D5E5DA}
+.hero figure img{aspect-ratio:4/3;border:6px solid #F4F7F2;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.hero figcaption{color:#BFD6C8}
+.hero .wrap.hstats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:12px;margin-top:clamp(28px,4vw,48px);position:relative}
+.hstats div{background:#F4F7F2;color:#0B3F26;border-radius:14px;padding:16px}.hstats b{display:block;font:700 clamp(24px,2.6vw,32px)/1.1 'Space Grotesk',sans-serif;white-space:nowrap}.hstats span{font-size:13px;line-height:1.35;display:block;margin-top:4px}
+@media (max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .wrap.hstats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero band">
+<div class="sun" aria-hidden="true"></div>
+<div class="wrap">
+<div>
+<div class="brand"><img src="{{IMG:logo}}" alt="Shurjo Ghat logo"><div><strong>Team Shurjo Ghat</strong><small>National Greenovation Challenge 2026 · Portfolio</small></div></div>
+<h1>Shurjo Ghat</h1>
+<p class="tag">Clean, affordable power for Bangladesh's river boats. Keep your boat. Keep your engine. Pay only on the days you sail.</p>
+<div class="chips"><span>{{I:bolt}}Electric retrofit</span><span>{{I:swap}}Battery-as-a-service</span><span>{{I:sun}}Rooftop solar + off-peak grid</span><span>{{I:battery}}LiFePO4 only</span></div>
+</div>
+<figure><img src="{{IMG:boat}}" alt="A wooden country boat moored on a wide river"><figcaption>A country boat on the river, from our field visit in Patuakhali</figcaption></figure>
+</div>
+<div class="wrap hstats">
+<div style="--c:#FFD23F">{{I:wallet}}<b>Tk 0</b><span>upfront for the boatman</span></div>
+<div style="--c:#7FE0C0">{{I:coins}}<b>Tk 150</b><span>saved per fishing day, after remaining diesel {{S:1,2,26,O1}}</span></div>
+<div style="--c:#8FD3FF">{{I:fuel}}<b>12,218 L</b><span>diesel replaced a year, per ghat {{S:26,O1}}</span></div>
+<div style="--c:#FFB3D1">{{I:leaf}}<b>28 t</b><span>CO2 avoided a year, per ghat (net of grid) {{S:25,O1}}</span></div>
+</div>
+</header>
+<style>
+html{scroll-padding-top:60px}
+.snav{position:sticky;top:0;z-index:60;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.snav div{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,32px);display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.snav a{flex:none;padding:13px 11px;font:600 13.5px Inter,sans-serif;color:var(--soft);text-decoration:none;border-bottom:3px solid transparent}
+.snav a:hover,.snav a.on{color:var(--green);border-bottom-color:var(--amber)}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:26px}
+.vids figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.vids video{width:100%;aspect-ratio:16/9;display:block;border-radius:10px;background:#F6F8F5}
+.vids code{background:var(--tint);padding:1px 6px;border-radius:5px;font-size:13px}
+.vids b{display:block;font:700 17px 'Space Grotesk',sans-serif;color:var(--green);margin:10px 0 2px}
+.vids figcaption{font-size:14px;color:var(--soft);line-height:1.45}
+.vids.one{grid-template-columns:minmax(0,1fr);max-width:860px}.vids.iv{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.vids.iv video{aspect-ratio:9/16;object-fit:cover}
+@media (max-width:860px){.vids{grid-template-columns:minmax(0,1fr)}.vids.iv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<nav class="snav" aria-label="Sections"><div>
+<a href="#problem" style="--c:#FF5C4D">{{I:alert}}Problem</a><a href="#history" style="--c:#6B47F0">{{I:history}}Why it stalled</a><a href="#solution" style="--c:#068A47">{{I:swap}}Solution</a><a href="#unique" style="--c:#0791A5">{{I:sparkle}}Why us</a><a href="#engineering" style="--c:#1E88FF">{{I:ruler}}Engineering</a><a href="#market" style="--c:#FF7A00">{{I:map}}Go-to-market</a><a href="#model" style="--c:#E69500">{{I:coins}}Business model</a><a href="#numbers" style="--c:#6B47F0">{{I:chart}}Numbers</a><a href="#stakeholders" style="--c:#FF5C4D">{{I:target}}Stakeholders</a><a href="#risk" style="--c:#FFA800">{{I:shield}}Risks</a><a href="#impact" style="--c:#8BD13F">{{I:leaf}}Impact</a><a href="#climate" style="--c:#12A66A">{{I:cloud}}Carbon and water</a><a href="#roadmap" style="--c:#FF5C4D">{{I:flag}}Roadmap</a><a href="#partners" style="--c:#6B47F0">{{I:link}}Partners</a><a href="#scale" style="--c:#0791A5">{{I:map}}Map</a><a href="#videos" style="--c:#F0468C">{{I:video}}Videos</a><a href="#lab" style="--c:#1E88FF">{{I:code}}Simulations</a><a href="#team" style="--c:#6B47F0">{{I:users}}Team</a><a href="#sources" style="--c:#068A47">{{I:link}}Sources</a>
+</div></nav>
+<script>document.addEventListener('DOMContentLoaded',function(){var l=[].slice.call(document.querySelectorAll('.snav a'));if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){l.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});l.forEach(function(a){var t=document.querySelector(a.getAttribute('href'));if(t)io.observe(t)})});</script>
+
+
+<style>
+.bars{display:flex;flex-direction:column;gap:10px;margin-top:22px}.bars div{display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:12px;align-items:center;font-size:14px}
+.bars i{display:block;height:16px;border-radius:8px;background:var(--teal)}.bars div:last-child i{background:var(--green)}.bars b{text-align:right;white-space:nowrap}
+.fails{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}.fails div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}.fails p{font-size:14px;color:var(--soft);margin-top:6px}
+@media (max-width:760px){.fails{grid-template-columns:minmax(0,1fr)}.bars div{grid-template-columns:110px minmax(0,1fr) 60px}}
+</style>
+<style>
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:700 12.5px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--c,var(--coral));background:color-mix(in srgb,var(--c,var(--coral)) 14%,transparent);padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.eyebrow .ic{width:16px;height:16px}
+.ctx{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:30px}
+.ctile{background:var(--c);color:#0B2A1E;border-radius:16px;padding:16px 14px 14px;display:flex;flex-direction:column;gap:2px;position:relative;overflow:hidden}
+.ctile .ib{background:rgba(255,255,255,.55);color:#0B2A1E;width:38px;height:38px;border-radius:11px;margin-bottom:8px}.ctile .ib .ic{width:21px;height:21px}
+.ctile b{font:700 clamp(22px,2.3vw,30px)/1.05 'Space Grotesk',sans-serif;white-space:nowrap}
+.ctile span.t{font-size:13.5px;line-height:1.3;font-weight:600}
+.ctile small{font-size:11.5px;line-height:1.3;opacity:.78;margin-top:6px;display:block}
+.ctile small a{color:inherit}
+.dkn{font-size:13px;color:var(--soft);margin-top:12px;display:flex;gap:8px;align-items:flex-start}.dkn .ic{flex:none;margin-top:2px;color:var(--amber)}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.qcard{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:18px 18px 16px;position:relative}
+.qcard .qi{position:absolute;right:14px;top:12px;color:var(--c);opacity:.28}.qcard .qi .ic{width:34px;height:34px}
+.qcard blockquote{margin:0;font-size:17px;line-height:1.65;padding-right:34px}
+:lang(bn){font-family:'Noto Sans Bengali','Hind Siliguri','Kalpurush','Nirmala UI','Vrinda',system-ui,sans-serif}
+.qcard .tr{margin-top:10px;font-size:14px;color:var(--soft);font-style:italic;border-top:1px dashed var(--line);padding-top:10px}
+.qwho{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px;font-size:14px;color:var(--soft)}
+.qwho .chip{display:inline-flex;gap:6px;align-items:center;background:var(--tint);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}.qwho .chip .ic{width:15px;height:15px;color:var(--green)}
+.fun{margin-top:36px}.fun h3{display:flex;align-items:center;gap:10px;font-size:22px;margin:0 0 4px}
+.pp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative;overflow:hidden}
+.pcard::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--c)}
+.pcard .n{position:absolute;right:12px;top:14px;font:700 28px/1 'Space Grotesk',sans-serif;color:var(--c);opacity:.22}
+.pcard .ib{background:var(--c);color:#fff;margin:6px 0 10px}
+.pcard h4{margin:0 0 4px;font:700 17px 'Space Grotesk',sans-serif}.pcard p{font-size:14px;color:var(--soft);line-height:1.5}
+.pcard small{display:block;margin-top:8px;font-size:12px;color:var(--soft)}
+.core{margin:22px 0 4px;border-radius:20px;padding:22px clamp(18px,3vw,34px);background:linear-gradient(120deg,#FF5C4D,#FF8A3D 55%,#FFB000);color:#2A0F05;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;box-shadow:0 14px 34px -14px rgba(255,92,77,.7)}
+.core .ib{width:64px;height:64px;border-radius:18px;background:#2A0F05;color:#FFD23F}.core .ib .ic{width:34px;height:34px}
+.core small{display:block;font:700 12.5px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.core strong{display:block;font:700 clamp(28px,4.6vw,48px)/1.02 'Space Grotesk',sans-serif;letter-spacing:-.01em}
+.core p{margin-top:6px;font-size:15px;max-width:60ch;font-weight:500}
+.gapbox{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;margin-top:28px;background:linear-gradient(120deg,color-mix(in srgb,var(--violet) 16%,var(--card)),var(--card));border:1px solid color-mix(in srgb,var(--violet) 40%,var(--line));border-radius:16px;padding:18px 20px}
+.gapbox .ib{background:var(--violet);color:#fff}.gapbox b{font:700 19px 'Space Grotesk',sans-serif;display:block;margin-bottom:2px}.gapbox p{font-size:15px}
+.tl{list-style:none;margin:16px 0 0;padding:0 0 0 0;position:relative;display:grid;gap:12px}
+.tl::before{content:"";position:absolute;left:29px;top:12px;bottom:12px;width:3px;border-radius:3px;background:linear-gradient(var(--sky),var(--violet),var(--coral))}
+.tl li{display:grid;grid-template-columns:60px 1fr;gap:12px;align-items:start;position:relative}
+.tl .yr{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:#fff;font:700 15px 'Space Grotesk',sans-serif;border:4px solid var(--bg);position:relative;z-index:1;box-shadow:0 0 0 2px var(--c)}
+.alt .tl .yr{border-color:var(--tint)}
+.tl .tc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:12px 16px}
+.tl .tc b{display:flex;gap:8px;align-items:center;font:700 16px 'Space Grotesk',sans-serif}.tl .tc b .ic{width:18px;height:18px;color:var(--c)}
+.tl .tc p{font-size:14px;color:var(--soft);margin-top:3px}
+.tl .tc .res{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);padding:3px 10px;border-radius:999px}
+.finding{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;background:var(--deep);color:#F4F7F2;border-radius:16px;padding:16px 20px}
+.finding .ib{background:var(--amber);color:#2A1A00}.finding b{color:#FFD23F}.finding p{font-size:15px}
+.abroad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.acard{border-radius:16px;padding:16px;color:#0B2A1E;background:var(--c);display:flex;flex-direction:column;gap:4px}
+.acard big{display:block;font:700 clamp(30px,3.4vw,42px)/1 'Space Grotesk',sans-serif}
+.acard .pl{font:700 12.5px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;display:flex;gap:6px;align-items:center}.acard .pl .ic{width:15px;height:15px}
+.acard p{font-size:14px;line-height:1.45}.acard .lesson{margin-top:auto;padding-top:8px;font-weight:700;font-size:13.5px;display:flex;gap:6px;align-items:flex-start}.acard .lesson .ic{width:16px;height:16px;flex:none;margin-top:2px}
+.acard small{font-size:11.5px;opacity:.75;line-height:1.3}.acard small a{color:inherit}
+.warns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.wcard{display:grid;grid-template-columns:auto 1fr;gap:12px;background:var(--card);border:2px dashed var(--coral);border-radius:16px;padding:14px 16px}
+.wcard .ib{background:var(--coral);color:#fff}.wcard b{font:700 16px 'Space Grotesk',sans-serif}.wcard p{font-size:14px;color:var(--soft);margin-top:2px}.wcard .lesson{font-weight:700;color:var(--ink);font-size:13.5px;margin-top:4px}
+.mistake{margin-top:26px;border-radius:20px;padding:22px clamp(18px,3vw,32px);background:linear-gradient(120deg,#0A8F5B,#12B886 60%,#7FE0C0);color:#04261A;display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.mistake .ib{width:60px;height:60px;border-radius:18px;background:#04261A;color:#7FE0C0}.mistake .ib .ic{width:32px;height:32px}
+.mistake small{font:700 12.5px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;display:block;opacity:.8}
+.mistake p{font-size:clamp(16px,1.7vw,19px);line-height:1.45;font-weight:600;margin-top:4px}
+.three{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.three span{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.55);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700}.three .ic{width:16px;height:16px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pair img{aspect-ratio:4/3;object-fit:cover}
+@media (max-width:1000px){.ctx{grid-template-columns:repeat(3,minmax(0,1fr))}.pp,.abroad{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.ctx{grid-template-columns:repeat(2,minmax(0,1fr))}.quotes,.warns{grid-template-columns:minmax(0,1fr)}.pp,.abroad{grid-template-columns:minmax(0,1fr)}.core,.mistake,.gapbox,.finding{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:46px 1fr}.tl .yr{width:46px;height:46px;font-size:12px}.tl::before{left:22px}}
+</style>
+<section class="band" id="problem"><div class="wrap">
+<span class="eyebrow" style="--c:var(--coral)">{{I:alert}}The problem</span>
+<div class="grid2">
+<div>
+<h2 class="ih"><span class="ib" style="--c:var(--coral)">{{I:alert}}</span><span>Diesel is eating the boatman's income</span></h2>
+<p class="lead">Small wooden boats carry fish and people on Bangladesh's southern rivers. Almost all run on a 10-12 HP diesel engine, and diesel became 35% dearer in 2026 {{S:1,2}}. The rivers are there, the boats are there, and the fuel bill is the one cost the boatman cannot control.</p>
+<div class="bars" aria-label="Diesel price in 2026">
+<div><span>Start of 2026</span><i style="width:74%;background:linear-gradient(90deg,#12B886,#7FE0C0)"></i><b>Tk 100</b></div>
+<div><span>April 2026</span><i style="width:85%;background:linear-gradient(90deg,#FFB000,#FFD23F)"></i><b>Tk 115</b></div>
+<div><span>September onward</span><i style="width:100%;background:linear-gradient(90deg,#FF5C4D,#FF8A3D)"></i><b>Tk 135</b></div>
+</div>
+<p class="srcline">Sources: {{S:1,2}} Tk 115 to Tk 135 on 21 Sep 2026.</p>
+</div>
+<figure><div class="pair"><img src="{{IMG:engine}}" alt="An old single-cylinder diesel engine inside a wooden boat"><img src="{{IMG:engine2}}" alt="A second old diesel engine on another wooden boat, with a fuel line and rope beside it"></div><figcaption>Two of the old single-cylinder diesel engines we saw on boats at the ghat. We keep this engine as backup: a fishing boat burns 4-5 litres a day (Tk 540-675), from our interviews at Hajirhat {{S:26}}</figcaption></figure>
+</div>
+
+<div class="ctx" aria-label="Context in numbers">
+<div class="ctile" style="--c:#8FD3FF"><span class="ib">{{I:waves}}</span><b>1,415</b><span class="t">rivers in Bangladesh</span><small>BWDB and NRCC, 2025, as given in our deck {{S:O7}}</small></div>
+<div class="ctile" style="--c:#7FE0C0"><span class="ib">{{I:map}}</span><b>24,140 km</b><span class="t">of waterway network</span><small>BIWTA, as given in our deck {{S:O7}}</small></div>
+<div class="ctile" style="--c:#FF9C8F"><span class="ib">{{I:fuel}}</span><b>Tk 135/L</b><span class="t">diesel, up 35% in 2026</span><small>Reuters, 21 Sep 2026 {{S:1,2}}</small></div>
+<div class="ctile" style="--c:#FFD23F"><span class="ib">{{I:boat}}</span><b>500,000+</b><span class="t">boats suitable for solar conversion</span><small>UNDP, 2018, as given in our deck {{S:O7,17}}</small></div>
+<div class="ctile" style="--c:#C9B8FF"><span class="ib">{{I:cloud}}</span><b>~3 Mt</b><span class="t">greenhouse-gas mitigation potential</span><small>SREDA, as given in our deck {{S:O7}}</small></div>
+<div class="ctile" style="--c:#FFB3D1"><span class="ib">{{I:sun}}</span><b>5</b><span class="t">pilot solar boats, none scaled</span><small>SREDA and UNDP {{S:17,O7}}</small></div>
+</div>
+<p class="dkn">{{I:doc}}<span>Figures marked "as given in our deck" come from our early Sfuron pitch deck, which names the organisation shown. We have not re-checked them against the originals.</span></p>
+
+<div class="fun">
+<span class="eyebrow" style="--c:var(--sky)">{{I:quote}}From the field</span>
+<h3>In their words</h3>
+<p class="lead" style="margin-top:4px">A fisherman at Hajirhat Bazar Ghat, interviewed by our team in May 2026 {{S:26,O7}}. Bangla as spoken; English translations are ours.</p>
+<div class="quotes">
+<figure class="qcard" style="--c:var(--coral)"><span class="qi">{{I:quote}}</span><blockquote lang="bn">&ldquo;নৌকা চালানোর সবচেয়ে বড় খরচ ডিজেলে। নদীতে মাছ ধরতে গেলে দিনে প্রায় ৪–৫ লিটার ডিজেল লাগে।&rdquo;</blockquote><p class="tr">The biggest cost of running a boat is diesel. Going out to fish on the river takes about 4-5 litres a day.</p></figure>
+<figure class="qcard" style="--c:var(--amber)"><span class="qi">{{I:quote}}</span><blockquote lang="bn">&ldquo;সরকার যদি আমাদের নতুন নৌকা বা ভালো ইঞ্জিনের ব্যবস্থা করে দিত, তাহলে আমাদের কষ্ট অনেক কমে যেত।&rdquo;</blockquote><p class="tr">If the government arranged a new boat or a better engine for us, our hardship would ease a lot.</p></figure>
+<figure class="qcard" style="--c:var(--green)"><span class="qi">{{I:quote}}</span><blockquote lang="bn">&ldquo;সোলার চার্জিং স্টেশন যদি স্থায়ীভাবে করা হয়, তাহলে অবশ্যই উপকার হবে। অস্থায়ী হলে নিরাপত্তার সমস্যা থাকবে।&rdquo;</blockquote><p class="tr">If a solar charging station is built to stay, it will certainly help. If it is temporary, there will be a security problem.</p></figure>
+<figure class="qcard" style="--c:var(--violet)"><span class="qi">{{I:quote}}</span><blockquote lang="bn">&ldquo;গত ৫–৭ মাস ধরে নদীতে তেমন মাছ নেই। আর ঘূর্ণিঝড় হলে তীরে বসে থাকতে হয়, তখন মাছ ধরা আর আয়-রোজগার দুটোই বন্ধ হয়ে যায়।&rdquo;</blockquote><p class="tr">For the past 5-7 months there has hardly been any fish in the river. When a cyclone comes we sit on the shore, and fishing and earning both stop.</p></figure>
+</div>
+<div class="qwho"><b>What we observed:</b><span class="chip">{{I:fuel}}High fuel burden</span><span class="chip">{{I:trenddown}}Declining fish catch</span><span class="chip">{{I:users}}No cooperative</span><span class="chip">{{I:boat}}Need for better boats and engines</span></div>
+</div>
+
+<div class="fun">
+<span class="eyebrow" style="--c:var(--rose)">{{I:search}}Painpoints, impacts and the core issue</span>
+<h3>What the boatman feels, and where it leads</h3>
+<div class="pp">
+<div class="pcard" style="--c:var(--coral)"><span class="n">01</span><span class="ib">{{I:fuel}}</span><h4>Fuel burden</h4><p>Diesel rose from Tk 100 to Tk 135 a litre in 2026, and a boat burns 4-5 litres a day.</p><small>Field survey, 2026 {{S:1,2,26}}</small></div>
+<div class="pcard" style="--c:var(--amber)"><span class="n">02</span><span class="ib">{{I:pin}}</span><h4>Supply insecurity</h4><p>Fuel comes only from nearby bazaars, with no local energy alternative.</p><small>Field survey, 2026 {{S:26,O7}}</small></div>
+<div class="pcard" style="--c:var(--violet)"><span class="n">03</span><span class="ib">{{I:storm}}</span><h4>Fragile livelihoods</h4><p>Falling catches and cyclones cut income for weeks at a time.</p><small>Field survey, 2026 {{S:26,O7}}</small></div>
+<div class="pcard" style="--c:var(--sky)"><span class="n">04</span><span class="ib">{{I:wallet}}</span><h4>Limited assets</h4><p>Most cannot afford better boats, engines or gear. A boat and engine cost about Tk 30,000.</p><small>Field survey, 2026 {{S:26,O7}}</small></div>
+</div>
+<div class="core"><span class="ib">{{I:fuel}}</span><div><small>Core issue</small><strong>Diesel dependency</strong><p>Bangladesh's inland fishing fleet still depends on imported diesel in shallow-water engines, and every price rise lands on the boatman.</p></div></div>
+<div class="pp">
+<div class="pcard" style="--c:var(--green)"><span class="n">A</span><span class="ib">{{I:leaf}}</span><h4>Environmental</h4><p>Diesel engines release greenhouse gases and oil into the rivers.</p><small>IPCC, 2006, as given in our deck {{S:O7}}</small></div>
+<div class="pcard" style="--c:var(--rose)"><span class="n">B</span><span class="ib">{{I:trenddown}}</span><h4>Economic</h4><p>Rising fuel costs cut small-scale fishing profits.</p><small>Field survey, 2026 {{S:26,O7}}</small></div>
+<div class="pcard" style="--c:var(--teal)"><span class="n">C</span><span class="ib">{{I:users}}</span><h4>Social</h4><p>12% of Bangladeshis depend on fisheries, and diesel puts that at risk.</p><small>LightCastle, 2025, as given in our deck {{S:O7}}</small></div>
+<div class="pcard" style="--c:var(--lime)"><span class="n">D</span><span class="ib">{{I:bolt}}</span><h4>Energy</h4><p>500,000+ boats still run on imported diesel.</p><small>UNDP, 2018, as given in our deck {{S:O7,17}}</small></div>
+</div>
+<div class="gapbox"><span class="ib">{{I:search}}</span><div><b>The gap</b><p>SREDA and UNDP piloted five solar boats and a retrofit was designed, yet no standard kit, financing or ghat charger has reached fishermen {{S:17,29,O7}}.</p></div></div>
+</div>
+
+<div class="fails">
+<div style="border-top:5px solid var(--coral)"><h3>{{I:boat}} A new electric boat</h3><p>Costs far more than a boatman can borrow, and throws away the boat he already owns.</p></div>
+<div style="border-top:5px solid var(--amber)"><h3>{{I:sun}} Solar on the boat alone</h3><p>Earlier SREDA/UNDP solar boats stayed experimental: a roof panel cannot supply a full working day {{S:17,29}}.</p></div>
+<div style="border-top:5px solid var(--violet)"><h3>{{I:battery}} Lead-acid batteries</h3><p>About 120 kg for the energy two 25 kg LiFePO4 packs hold, short-lived, and a lead waste problem {{S:A1}}.</p></div>
+</div>
+<h3 style="margin-top:34px">{{I:boat}}The boats and ghats we mean</h3>
+<div class="pband">
+<figure><img src="{{IMG:ph_gadkhali}}" alt="A crowded wooden river ferry with passengers on deck and roof, tied up at a ghat in the Sundarbans" loading="lazy"><figcaption><b>A crowded river ferry</b>Gadkhali, Sundarbans<span class="cr">Photo: Carries mum, CC BY-SA 4.0 {{S:P1}}</span></figcaption></figure>
+<figure><img src="{{IMG:ph_bhairab}}" alt="Passengers boarding wooden ferries at a river ghat under a stormy sky" loading="lazy"><figcaption><b>Ferries waiting at a ghat</b>Bhairab River, Khulna, before a storm<span class="cr">Photo: TanvirSdq, CC BY-SA 4.0 {{S:P2}}</span></figcaption></figure>
+<figure><img src="{{IMG:ph_padma}}" alt="A passenger motor launch moving across a wide, calm river" loading="lazy"><figcaption><b>A motor launch under way</b>Padma River, near Daulatdia<span class="cr">Photo: Shahnoor Habib Munmun, CC BY 3.0 {{S:P3}}</span></figcaption></figure>
+</div>
+<p class="pnote">Photos show the same kind of boats and ghats we work with. None is from Hajirhat Bazar; the team has not photographed the pilot site yet.</p>
+</div></section>
+
+<section class="band alt" id="history"><div class="wrap">
+<span class="eyebrow" style="--c:var(--violet)">{{I:history}}Why earlier efforts stalled</span>
+<h2 class="ih"><span class="ib" style="--c:var(--violet)">{{I:history}}</span><span>Bangladesh proved the boat. Others made it pay.</span></h2>
+<p class="lead">Each attempt at home showed that a solar boat works. None of them put a kit, a way to pay and a charger in the same place.</p>
+<ol class="tl">
+<li><span class="yr" style="--c:var(--sky)">2016</span><div class="tc" style="--c:var(--sky)"><b>{{I:wrench}}Solar ferry retrofit, Kabir et al.</b><p>A 48 V, 500 W motor and a 1 kW panel ran a Bangladeshi hull.</p><span class="res">Stayed a research prototype</span> <small>IEEE ICAEES 2016, as given in our deck {{S:O7}}</small></div></li>
+<li><span class="yr" style="--c:var(--teal)">2018</span><div class="tc" style="--c:var(--teal)"><b>{{I:boat}}SREDA-UNDP solar boat pilots</b><p>Five boats built, and about 500,000 convertible boats identified.</p><span class="res">Never reached boatmen</span> <small>UNDP Bangladesh, 2018 {{S:17,29,O7}}</small></div></li>
+<li><span class="yr" style="--c:var(--violet)">2019</span><div class="tc" style="--c:var(--violet)"><b>{{I:doc}}Solar-boat investment case</b><p>A business model on paper.</p><span class="res">No kit or ghat charger deployed since</span> <small>CDKN, 2019, as given in our deck {{S:O7}}</small></div></li>
+<li><span class="yr" style="--c:var(--green)">2021</span><div class="tc" style="--c:var(--green)"><b>{{I:check}}IDCOL solar irrigation</b><p>Fee-for-service with 50% grant and 35% loan. IDCOL has financed about 84% of installed solar-pump capacity.</p><span class="res">The model that scaled</span> <small>CDKN and IWMI {{S:L3,L4}}</small></div></li>
+<li><span class="yr" style="--c:var(--coral)">2026</span><div class="tc" style="--c:var(--coral)"><b>{{I:pin}}Hajirhat Bazar Ghat, Patuakhali</b><p>Diesel up from Tk 100 to Tk 135 a litre. No samity, no charger. Theft and running flat are the top fears.</p><span class="res">Where we start</span> <small>Field interviews, May 2026 {{S:1,2,26,O7}}</small></div></li>
+</ol>
+<div class="finding"><span class="ib">{{I:search}}</span><p><b>The finding that explains it.</b> Every Bangladeshi effort proved the boat works and stopped there. None shipped a kit for boats people already own, a way to pay, or a charger where boats land {{S:O7}}.</p></div>
+
+<div class="fun">
+<span class="eyebrow" style="--c:var(--green)">{{I:globe}}What made it stick abroad</span>
+<h3>Four places where it paid</h3>
+<div class="abroad">
+<div class="acard" style="--c:#7FE0C0"><span class="pl">{{I:ferry}}Kerala, India</span><big>30x</big><p>cheaper to run than diesel ferries, for the Aditya solar ferry.</p><span class="lesson">{{I:coins}}Fuel savings sell the switch</span><small>Kerala Water Transport Dept study {{S:L2}}</small></div>
+<div class="acard" style="--c:#FFD23F"><span class="pl">{{I:fish}}Kerala, India</span><big>84%</big><p>rise in fisherfolk earnings with solar-assisted e-boats.</p><span class="lesson">{{I:trendup}}Income, not carbon, drives adoption</span><small>CEEW, Feb 2023 {{S:L1}}</small></div>
+<div class="acard" style="--c:#8FD3FF"><span class="pl">{{I:plug}}Lake Victoria, Kenya</span><big>20-25%</big><p>monthly e-motor rent below the cost of running a petrol outboard, with batteries charged at a shore solar station.</p><span class="lesson">{{I:swap}}Rent paid from fuel savings</span><small>electrive.com, 2020; Baird Maritime {{S:32,16}}</small></div>
+<div class="acard" style="--c:#C9B8FF"><span class="pl">{{I:sun}}Lake Victoria, Uganda</span><big>20-60%</big><p>lower operating cost for 15 electric outboard boats charged by day from a solar mini-grid.</p><span class="lesson">{{I:pin}}Charge where boats land</span><small>ENGIE Equatorial, 2023, as given in our deck {{S:15,O7}}</small></div>
+</div>
+<div class="warns">
+<div class="wcard"><span class="ib">{{I:alert}}</span><div><b>Back to diesel: Sabangko, Indonesia</b><p>Undersized batteries and far-off chargers made fishers abandon e-boats (EnDev and GIZ, 2018-19, as given in our deck {{S:O7}}).</p><p class="lesson">Lesson: size for the worst trip and keep diesel.</p></div></div>
+<div class="wcard"><span class="ib">{{I:alert}}</span><div><b>30 ft sea boats, Gujarat, India</b><p>Retrofits on 30-ft sea boats could not meet power demand, and the project pivoted to costly new hulls (NavAlt, as given in our deck {{S:O7}}).</p><p class="lesson">Lesson: retrofit small, slow river boats only.</p></div></div>
+</div>
+</div>
+
+<div class="mistake"><span class="ib">{{I:flag}}</span><div><small>The mistake we will not repeat</small><p>Past efforts built a boat, not a system. Shurjo Ghat ships all three parts together.</p><div class="three"><span>{{I:wrench}}A retrofit kit for the boat he owns</span><span>{{I:coins}}Pay-as-you-sail, out of fuel savings</span><span>{{I:store}}A community-kept solar swap shop at the ghat</span><span>{{I:fuel}}Diesel kept as backup</span></div></div></div>
+</div></section>
+
+
+
+<style>
+.alt{background:var(--tint)}
+.flow{display:grid;grid-template-columns:1fr auto 1.2fr auto 1fr;gap:10px;align-items:stretch;margin-top:28px}
+.flow div{border-radius:14px;padding:16px;font-size:14px}.flow b{display:block;font-size:16px}.flow .a{background:var(--amber);color:#15212B}.flow .b{background:var(--deep);color:#F4F7F2}.flow .c{background:#1F6F78;color:#F4F7F2}.flow em{align-self:center;font-style:normal;font-size:22px;color:var(--teal)}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}.spec div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.spec ul{margin:10px 0 0;padding-left:18px;font-size:14px}.spec li{margin:6px 0}
+.note{margin-top:20px;background:var(--deep);color:#F4F7F2;border-radius:14px;padding:18px 22px;display:flex;gap:18px;align-items:center}.note b{font:700 36px/1 'Space Grotesk',sans-serif;color:var(--amber)}
+@media (max-width:760px){.flow{grid-template-columns:minmax(0,1fr)}.flow em{transform:rotate(90deg);justify-self:center}.spec{grid-template-columns:minmax(0,1fr)}.note{flex-direction:column;align-items:flex-start}}
+</style>
+<section class="band alt" id="solution"><div class="wrap">
+<div class="grid2">
+<div>
+<h2 class="ih"><span class="ib" style="--c:var(--green)">{{I:swap}}</span><span>Retrofit the boat. Swap the battery.</span></h2>
+<p class="lead">We add an electric drive to boats fishermen already own and run a battery-swap shop beside the ghat. The diesel engine stays for urgent trips.</p>
+</div>
+<figure><img src="{{IMG:model}}" alt="Table-top model of two retrofitted boats with solar canopies beside a solar charging shop" style="aspect-ratio:16/9"><figcaption>Our demonstration model, shown at the Renewable Energy Fest at BUET (Oct 2026)</figcaption></figure>
+</div>
+<div class="flow">
+<div class="a"><b>{{I:sun}}Rooftop solar</b>4.92 kWp, net-metered; about 42% of charging {{S:49,54,O1}}</div><em aria-hidden="true">→</em>
+<div class="b"><b>{{I:store}}Ghat swap shop</b>34 packs, 20 chargers; off-peak grid at night, never 5-11 pm {{S:31,O1}}</div><em aria-hidden="true">→</em>
+<div class="c"><b>{{I:boat}}Retrofitted boat</b>Swaps packs in minutes; diesel kept as backup</div>
+</div>
+<div class="spec">
+<div><h3>{{I:boat}}On the boat</h3><ul>
+<li>2 kW BLDC motor (3 kW peak), 48 V, on its own long-tail leg; programmable controller with a 44 V LiFePO4 cut-off {{S:39,46,47}}</li>
+<li>Swappable 51.2 V 50 Ah LiFePO4 packs, about 25 kg each: 2 on fishing boats, 1 plus a mid-day swap on ferries {{S:21,38,42,44,45}}</li>
+<li>Canopy solar on fishing boats only: 4 x 100 Wp in series on a 150 V MPPT {{S:57,58,59}}</li>
+<li>IP65 motor above the waterline, SS316 shaft, double-lip seals, zinc anode</li>
+<li>Wooden country boats with engines up to 16 HP are exempt from survey and registration {{S:35}}</li>
+<li>9 km/h on electric (diesel about 12); about 40 km per charge in still water (model estimate) {{S:T1,13,14,O1}}</li>
+</ul></div>
+<div><h3>{{I:store}}At the ghat shop</h3><ul>
+<li>8 x LONGi LR7-72HTH-615M (615 Wp at STC) = 4.92 kWp {{S:49}}</li>
+<li>Solis S5-GR3P5K 5 kW three-phase on-grid inverter {{S:50,T2}}</li>
+<li>Fixed 15° tilt facing south; 0.84 m row gap so the back row stays unshaded in winter {{S:54,O4,O1}}</li>
+<li>Net metering under the Net Metering Guideline 2025, which lists battery-charging stations (LT-D3) as eligible {{S:55,56,66}}</li>
+<li>15 kW connection; at most 11 chargers at once (13.8 kW); packs on racks 1 m above flood level; charging stations need government approval {{S:5,6,36,37,66,O1}}</li>
+</ul></div>
+</div>
+<div class="note"><b>70%</b><p>of diesel replaced is the planned figure. Our boat model allows close to 99% at 9 km/h; 70% leaves room for faster runs, long trips and strong currents. The pilot logbook will measure it {{S:O1,A1}}.</p></div>
+</div></section>
+
+<style>
+/* ---- new sections: unique, market, stakeholders, risk, climate, partners ---- */
+.imap{display:grid;gap:10px;margin-top:26px}
+.ir{display:grid;grid-template-columns:minmax(150px,1.05fr) minmax(0,1.3fr) 26px minmax(0,1.55fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:7px solid var(--c);border-radius:14px;padding:11px 14px;font-size:14px}
+.ir .from b{display:block;font:700 15px 'Space Grotesk',sans-serif}.ir .from small{color:var(--soft);font-size:12.5px}
+.cc{display:inline-block;background:var(--c);color:#fff;font:800 11px/1 Inter,sans-serif;border-radius:6px;padding:4px 6px;margin-right:6px;letter-spacing:.06em;vertical-align:middle}
+.ir .took,.ir .ours{display:flex;gap:8px;align-items:center}.ir .ic{flex:none;width:22px;height:22px;color:var(--c)}.ir .ours{font-weight:700}.ir .ar{font-size:20px;color:var(--c);text-align:center;font-weight:800}
+.ir .sr{font-size:12px;color:var(--soft)}
+.cmpw{overflow-x:auto;margin-top:22px;border-radius:16px;border:1px solid var(--line);background:var(--card)}
+.cmp{border-collapse:collapse;width:100%;min-width:680px;font-size:14px}.cmp th,.cmp td{padding:11px 12px;text-align:center;border-bottom:1px solid var(--line)}
+.cmp th:first-child,.cmp td:first-child{text-align:left;font-weight:600}.cmp thead th{font:700 14px 'Space Grotesk',sans-serif;vertical-align:bottom}
+.cmp .us{background:linear-gradient(180deg,#EDE7FF,#F6F2FF)}.cmp thead .us{background:#6B47F0;color:#fff;border-radius:12px 12px 0 0}
+.cmp .m{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;font-weight:800;font-size:15px}
+.cmp .y{background:#12A66A;color:#fff}.cmp .n{background:#FFD9D4;color:#B3261E}.cmp .u{background:#E7ECEF;color:#6B7B85}
+.cmp small{display:block;font-weight:400;color:var(--soft);font-size:11.5px;margin-top:3px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:12px 0 0;font-size:13px;color:var(--soft)}.legend .m{width:22px;height:22px;font-size:12px;margin-right:4px}
+.edge{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:22px}
+.edge div{background:var(--c);color:#0B2A1E;border-radius:16px;padding:16px 12px;text-align:center;font:700 15px/1.25 'Space Grotesk',sans-serif}.edge .ic{display:block;margin:0 auto 8px;width:34px;height:34px}
+.edge.dk div{color:#fff}
+.note2{margin-top:16px;display:flex;gap:10px;align-items:flex-start;background:#FFF3D6;border:1px solid #F4D58B;border-radius:12px;padding:10px 14px;font-size:13.5px;color:#5C4300}.note2 .ic{flex:none;width:20px;height:20px;margin-top:1px}
+.jr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:26px;position:relative}
+.jr>div{text-align:center;padding:0 8px;position:relative;font-size:14px}.jr>div:not(:last-child)::after{content:"";position:absolute;top:33px;left:calc(50% + 36px);right:calc(-50% + 36px);border-top:4px dotted var(--c)}
+.jr .ib{width:66px;height:66px;margin:0 auto 10px;border-radius:50%;box-shadow:0 6px 14px rgba(0,0,0,.14)}.jr .ib .ic{width:32px;height:32px}.jr b{display:block;font:700 16px 'Space Grotesk',sans-serif;margin-bottom:3px}.jr span.s{color:var(--soft);font-size:13px}
+.tiles4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
+.tiles4 div{background:var(--c);color:#0B2A1E;border-radius:16px;padding:16px}.tiles4 big{display:block;font:700 30px/1 'Space Grotesk',sans-serif;margin:6px 0 4px}.tiles4 .ic{width:26px;height:26px}.tiles4 small{display:block;font-size:13px;line-height:1.35}
+.chain{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-top:20px;align-items:stretch}
+.chain>div{background:var(--c);color:#0B2A1E;border-radius:14px;padding:14px 12px;font-size:13.5px;position:relative}.chain>div:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);font:800 20px sans-serif;color:var(--ink);z-index:2}
+.chain b{display:block;font:700 15px 'Space Grotesk',sans-serif;margin:6px 0 3px}.chain .ic{width:28px;height:28px}.chain.dk>div{color:#fff}.chain.dk .cite,.chain.dk .cite a{color:#fff}.pills .stamp{background:#15212B;color:#FFD23F;border-color:#15212B}
+.qs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 6px}.qs button{border:2px solid var(--c);background:#fff;color:var(--ink);border-radius:999px;padding:7px 13px;font:600 13.5px Inter,sans-serif;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.qs button .ic{width:16px;height:16px;color:var(--c)}.qs button.on{background:var(--c);color:#fff}.qs button.on .ic{color:#fff}
+.pi{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;margin-top:10px;align-items:start}
+.pig{position:relative;aspect-ratio:1.15;border-radius:18px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.pig .q{position:absolute;width:50%;height:50%;display:flex;padding:10px 12px;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.pig .q1{left:0;top:0;background:#FFF1D0;color:#7A5200}.pig .q2{left:50%;top:0;background:#FFE0DB;color:#9C2A1F;justify-content:flex-end}.pig .q3{left:0;top:50%;background:#EAF0F3;color:#51626C;align-items:flex-end}.pig .q4{left:50%;top:50%;background:#DDF3E8;color:#0B5A2F;align-items:flex-end;justify-content:flex-end}
+.pig .ax{position:absolute;font:700 11px Inter,sans-serif;color:#51626C;letter-spacing:.06em}.pig .axx{bottom:4px;left:50%;transform:translateX(-50%);background:#fff;padding:1px 8px;border-radius:99px}.pig .axy{left:4px;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left top;background:#fff;padding:1px 8px;border-radius:99px;white-space:nowrap;margin-top:60px}
+.dot{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;background:var(--c);color:#fff;font:800 14px Inter,sans-serif;display:grid;place-items:center;border:3px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.25);cursor:pointer;transition:transform .15s,opacity .2s}
+.dot:hover,.dot.sel{transform:scale(1.28);z-index:5}.dot.dim{opacity:.18}.dot.sel{outline:3px solid #15212B}
+.sdet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;position:sticky;top:70px;font-size:14px}
+.dm thead th.sr{color:#fff}.sdet h3{display:flex;gap:10px;align-items:center;margin:0 0 8px;font-size:18px}.sdet .ib{width:38px;height:38px;flex:none}
+.sdet dl{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;margin:0}.sdet dt{font-weight:700;color:var(--soft);display:flex;gap:5px;align-items:center;white-space:nowrap}.sdet dt .ic{width:15px;height:15px}.sdet dd{margin:0}
+.tagrow{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.tagrow span{background:var(--tint);border-radius:99px;padding:3px 9px;font-size:12px;font-weight:600}
+.leg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:13px}.leg i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.dm{margin-top:26px;overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.dm table{border-collapse:collapse;width:100%;min-width:720px;font-size:14px}.dm th,.dm td{padding:9px 8px;text-align:center;border-bottom:1px solid var(--line)}.dm th:first-child,.dm td:first-child{text-align:left;font-weight:600;padding-left:14px;min-width:210px}
+.dm thead th{font:700 12.5px Inter,sans-serif;vertical-align:bottom}.dm thead .ic{display:block;margin:0 auto 4px;width:22px;height:22px}
+.dm .l{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;font:800 14px Inter,sans-serif;color:#fff}
+.dm .D{background:#FF5C4D}.dm .A{background:#FFA800;color:#15212B}.dm .C{background:#1E88FF}.dm .I{background:#D3DCE1;color:#51626C}
+.dm .sr{font-weight:400;font-size:12px;color:var(--soft);text-align:left}
+.heatw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
+.heat{position:relative;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);gap:3px;aspect-ratio:1.05;padding:0 0 26px 26px}
+.heat .cell{border-radius:8px;position:relative;min-height:54px}.heat .ax{position:absolute;font:700 11.5px Inter,sans-serif;color:#51626C}.heat .axx{bottom:2px;left:50%;transform:translateX(-30%)}.heat .axy{left:0;top:50%;transform:rotate(-90deg) translateX(50%);transform-origin:left top;white-space:nowrap}
+.rd{position:absolute;inset:0;display:flex;flex-wrap:wrap;gap:3px;align-items:center;justify-content:center;padding:3px;align-content:center}
+.rd b{width:26px;height:26px;border-radius:50%;background:#15212B;color:#fff;font:800 12px Inter,sans-serif;display:grid;place-items:center;cursor:pointer;border:2px solid #fff;transition:transform .15s}
+.rd b:hover,.rd b.sel{transform:scale(1.25);background:#6B47F0}
+.rlist{display:grid;gap:8px}.rlist .r{display:grid;grid-template-columns:34px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px;font-size:13.5px;cursor:pointer;border-left:6px solid var(--c)}
+.rlist .r.sel{outline:3px solid #6B47F0}.rlist .r b{display:block}.rlist .r .ib{width:34px;height:34px}.rlist .r span.h{color:var(--soft)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.kp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;position:relative;overflow:hidden}.kp::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--c)}
+.kp .ib{width:34px;height:34px;margin-bottom:6px}.kp big{display:block;font:700 28px/1 'Space Grotesk',sans-serif;color:var(--c)}.kp span{font-size:13.5px;display:block;margin-top:3px}.kp em{display:inline-block;margin-top:7px;font:700 11px Inter,sans-serif;background:var(--c);color:#fff;border-radius:99px;padding:3px 9px;font-style:normal;letter-spacing:.04em}
+.sdgs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
+.pband{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0 4px}.pband figure{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.pband img{aspect-ratio:4/3;height:auto;border-radius:0;object-fit:cover}.pband figcaption{margin:0;padding:10px 14px 12px;font-size:13px;color:var(--soft)}.pband figcaption b{display:block;color:var(--ink);font:700 15px 'Space Grotesk',sans-serif;margin-bottom:2px}.pband .cr{display:block;font-size:11.5px;margin-top:4px}.pband .cr a{color:inherit}.pnote{font-size:12.5px;color:var(--soft);margin:8px 0 0}
+.sgu{background:#fff;border-radius:4px;padding:6px 6px 10px;color:#15212B;display:flex;flex-direction:column;gap:8px}.sgu img{display:block;width:100%;aspect-ratio:1/1;height:auto}.sgu p{font-size:13px;line-height:1.35;margin:0;padding:0 4px}.sgu .cite a{color:#0B6B8A}
+.un-disc{font-size:13px;color:#D5E5DA;margin-top:12px;max-width:900px}.un-disc a{color:#7FE0C0}
+@media (max-width:760px){.pband{grid-template-columns:minmax(0,1fr)}}
+.sg{background:var(--c);color:#fff;border-radius:6px;padding:12px;min-height:170px;display:flex;flex-direction:column}.sg i{font:800 40px/1 'Space Grotesk',sans-serif;font-style:normal}.sg b{font:800 14px/1.15 Inter,sans-serif;text-transform:uppercase;margin:4px 0 8px;letter-spacing:.02em}.sg p{font-size:13px;line-height:1.35;margin:0;margin-top:auto}.sg .ic{width:28px;height:28px;margin-top:6px}
+.pcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.pc{background:var(--card);border:1px solid var(--line);border-top:7px solid var(--c);border-radius:16px;padding:14px 16px;font-size:14px}.pc .ib{width:40px;height:40px;margin-bottom:8px}.pc b{display:block;font:700 16.5px 'Space Grotesk',sans-serif}.pc em{font-style:normal;display:inline-block;font:700 11px Inter,sans-serif;color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);border-radius:99px;padding:3px 9px;margin:6px 0}.pc p{margin:4px 0;color:var(--ink)}.pc small{color:var(--soft)}
+.stamp{display:inline-flex;align-items:center;gap:7px;background:#15212B;color:#FFD23F;border-radius:99px;padding:7px 14px;font:700 13px Inter,sans-serif;margin:6px 0 0}.stamp .ic{width:16px;height:16px}
+.lcards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.lcard{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13.5px;display:flex;flex-direction:column;gap:4px;transition:transform .15s,box-shadow .15s}.lcard:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(0,0,0,.12)}
+.lcard .lt{display:inline-flex;gap:6px;align-items:center;align-self:flex-start;background:var(--c);color:#fff;border-radius:99px;padding:3px 10px 3px 8px;font:700 11.5px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase}.lcard .lt .ic{width:14px;height:14px}
+.lcard a.t{font:700 15px/1.25 'Space Grotesk',sans-serif;color:var(--ink);text-decoration:none}.lcard a.t::after{content:"";position:absolute;inset:0;border-radius:14px}.lcard .ls{color:var(--soft);font-size:12.5px}.lcard p{margin:2px 0 0}.lcard small{position:relative;z-index:2;color:var(--soft)}
+.aq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}.aq div{background:var(--c);color:#06261A;border-radius:16px;padding:14px;font-size:13.5px}.aq .ic{width:28px;height:28px}.aq b{display:block;font:700 15px 'Space Grotesk',sans-serif;margin:6px 0 2px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.cta a{display:inline-flex;gap:8px;align-items:center;background:#15212B;color:#fff;border-radius:99px;padding:10px 18px;font:700 14px Inter,sans-serif;text-decoration:none}.cta a .ic{width:18px;height:18px}.cta a:hover{background:#6B47F0}
+@media (max-width:980px){.pi,.heatw{grid-template-columns:minmax(0,1fr)}.sdet{position:static}.sdgs{grid-template-columns:repeat(3,minmax(0,1fr))}.kpis,.aq,.tiles4{grid-template-columns:repeat(2,minmax(0,1fr))}.pcards,.lcards{grid-template-columns:repeat(2,minmax(0,1fr))}.edge{grid-template-columns:repeat(2,minmax(0,1fr))}.chain{grid-template-columns:minmax(0,1fr)}.chain>div:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-16px;transform:translateX(-50%)}}
+@media (max-width:760px){.ir{grid-template-columns:minmax(0,1fr)}.ir .ar{transform:rotate(90deg)}.jr{grid-template-columns:minmax(0,1fr);gap:18px}.jr>div:not(:last-child)::after{display:none}.pcards,.lcards,.sdgs,.kpis,.aq,.tiles4,.edge{grid-template-columns:minmax(0,1fr)}.sdgs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+[data-theme=dark] .qs button,[data-theme=dark] .pig{background:#1B2830}
+</style>
+<section class="band" id="unique"><div class="wrap">
+<span class="eyebrow" style="--c:var(--sky)">{{I:globe}}Home and abroad</span>
+<h2 class="ih"><span class="ib" style="--c:var(--sky)">{{I:sparkle}}</span><span>What we borrowed, and why we are different</span></h2>
+<p class="lead">Seventeen projects taught us one thing each. None is the combination we are building.</p>
+<div class="imap">
+<div class="ir" style="--c:#12A66A"><div class="from"><span class="cc">BD</span><b>IDCOL solar pumps</b><small>Bangladesh</small></div><div class="took">{{I:coins}}Pay per use, with a lender behind it</div><span class="ar">→</span><div class="ours">{{I:calendar}}Daily Pass, 4% startup loan behind the shop</div><span class="sr">{{S:L3,L4,30}}</span></div>
+<div class="ir" style="--c:#FF5C4D"><div class="from"><span class="cc">BD</span><b>Grameen Shakti</b><small>Bangladesh</small></div><div class="took">{{I:wrench}}Local technicians, trained at scale</div><span class="ar">→</span><div class="ours">{{I:users}}A ghat technician who fits and services kits</div><span class="sr">{{S:60,61}}</span></div>
+<div class="ir" style="--c:#1E88FF"><div class="from"><span class="cc">BD</span><b>SREDA-UNDP solar boats</b><small>Bangladesh</small></div><div class="took">{{I:boat}}Solar saves about 6.67 L of diesel a day</div><span class="ar">→</span><div class="ours">{{I:wrench}}Retrofit boats people own, no new hull</div><span class="sr">{{S:17,29}}</span></div>
+<div class="ir" style="--c:#FFA800"><div class="from"><span class="cc">BD</span><b>Meghna fishermen</b><small>Bangladesh</small></div><div class="took">{{I:store}}Riverbank solar shops already trusted</div><span class="ar">→</span><div class="ours">{{I:swap}}A solar swap shop at the ghat they use</div><span class="sr">{{S:N2}}</span></div>
+<div class="ir" style="--c:#0791A5"><div class="from"><span class="cc">KE</span><b>ASOBO, Lake Victoria</b><small>Kenya</small></div><div class="took">{{I:plug}}Rent the motor, charge on shore</div><span class="ar">→</span><div class="ours">{{I:fuel}}Keep the diesel, rent power by the day</div><span class="sr">{{S:16,32}}</span></div>
+<div class="ir" style="--c:#6B47F0"><div class="from"><span class="cc">IN</span><b>Aditya, Kerala</b><small>India</small></div><div class="took">{{I:trenddown}}Low running cost sells the switch</div><span class="ar">→</span><div class="ours">{{I:wallet}}Boatman keeps part of every day's saving</div><span class="sr">{{S:L2,N4}}</span></div>
+<div class="ir" style="--c:#F0468C"><div class="from"><span class="cc">IN</span><b>CEEW, Kerala e-boats</b><small>India</small></div><div class="took">{{I:trendup}}Income, not carbon, drives adoption</div><span class="ar">→</span><div class="ours">{{I:coins}}Pass set below the saving: about Tk 150 kept a day</div><span class="sr">{{S:L1,O1}}</span></div>
+<div class="ir" style="--c:#8BD13F"><div class="from"><span class="cc">UG</span><b>ENGIE mini-grid</b><small>Uganda</small></div><div class="took">{{I:pin}}Charge where the boats land</div><span class="ar">→</span><div class="ours">{{I:store}}The shop stands at the ghat</div><span class="sr">{{S:15,O7,N20}}</span></div>
+<div class="ir" style="--c:#FF7A00"><div class="from"><span class="cc">ID</span><b>Sabangko</b><small>Indonesia, a warning</small></div><div class="took">{{I:alert}}Small batteries sent fishers back to diesel</div><span class="ar">→</span><div class="ours">{{I:battery}}Size for the worst trip; diesel stays</div><span class="sr">{{S:O7}}</span></div>
+<div class="ir" style="--c:#7F56D9"><div class="from"><span class="cc">IN</span><b>Gujarat sea boats</b><small>India, a warning</small></div><div class="took">{{I:alert}}30 ft sea boats outgrew a retrofit</div><span class="ar">→</span><div class="ours">{{I:boat}}Small, slow river boats only</div><span class="sr">{{S:O7,35}}</span></div>
+</div>
+<h3 style="margin-top:38px">Seven more we found later, mostly confirming the design</h3>
+<div class="imap" style="margin-top:14px">
+<div class="ir" style="--c:#0B7285"><div class="from"><span class="cc">US</span><b>I Gotta, Alaska</b><small>USA</small></div><div class="took">{{I:fuel}}Diesel for the run, electric while fishing</div><span class="ar">→</span><div class="ours">{{I:history}}Measure real boat hours first, then size the pack</div><span class="sr">{{S:N11,N12}}</span></div>
+<div class="ir" style="--c:#7048E8"><div class="from"><span class="cc">CA</span><b>Glas Ocean Electric</b><small>Canada</small></div><div class="took">{{I:wrench}}Drop-in motor kit, diesel kept as back-up</div><span class="ar">→</span><div class="ours">{{I:eye}}Log every switch to diesel, and why</div><span class="sr">{{S:N14}}</span></div>
+<div class="ir" style="--c:#E8590C"><div class="from"><span class="cc">RW</span><b>Ampersand</b><small>Rwanda and Kenya</small></div><div class="took">{{I:swap}}The company owns the packs, the rider pays per swap</div><span class="ar">→</span><div class="ours">{{I:calendar}}We own the packs, the boatman pays by the working day</div><span class="sr">{{S:N15,N16}}</span></div>
+<div class="ir" style="--c:#12A66A"><div class="from"><span class="cc">BD</span><b>SOLshare SOLmobility</b><small>Bangladesh</small></div><div class="took">{{I:plug}}Pay-as-you-go lithium packs for e-rickshaws</div><span class="ar">→</span><div class="ours">{{I:boat}}The same lease, for boats on a river</div><span class="sr">{{S:N17}}</span></div>
+<div class="ir" style="--c:#1E88FF"><div class="from"><span class="cc">BD</span><b>EnDev and NESCO</b><small>Bangladesh</small></div><div class="took">{{I:bolt}}A 25 kW net-metered solar charging pilot</div><span class="ar">→</span><div class="ours">{{I:store}}The shop follows the same net-metering route</div><span class="sr">{{S:N18}}</span></div>
+<div class="ir" style="--c:#D6336C"><div class="from"><span class="cc">ID</span><b>Azura, Bali</b><small>Indonesia</small></div><div class="took">{{I:users}}Nine engines pooled among 78 boat owners</div><span class="ar">→</span><div class="ours">{{I:swap}}The shop at the ghat that their trial still lacked</div><span class="sr">{{S:N13}}</span></div>
+<div class="ir" style="--c:#0CA678"><div class="from"><span class="cc">TH</span><b>MINE Smart Ferry</b><small>Thailand</small></div><div class="took">{{I:ferry}}The pier as the energy hub, bank-financed</div><span class="ar">→</span><div class="ours">{{I:coins}}Prove one ghat first, then ask a bank for more</div><span class="sr">{{S:N19}}</span></div>
+</div>
+<div class="note2" style="margin-top:14px">{{I:doc}}<div><b>Two papers behind the design.</b> A 2016 Bangladeshi study modelled a solar-diesel hybrid boat and found it feasible {{S:N21}}. A 2021 Thai-Vietnamese paper built a long-tail motor lighter than the Honda GX270 petrol engine it replaces {{S:N22}}. The SREDA-UNDP programme sizes the country boat market at about 500,000 {{S:N23}}. <b>One caution:</b> the Alaska boat's 80% fuel cut is a modelled projection, not a measurement; the project's own draft report says 60% on a typical day {{S:N12}}. Our 70% target is a plan, not a result.</div></div>
+
+<div class="fun" style="margin-top:44px">
+<span class="eyebrow" style="--c:#6B47F0">{{I:target}}Why we are unique</span>
+<h3>Five parts that nobody we found combines</h3>
+<div class="edge">
+<div style="--c:#7FE0C0">{{I:wrench}}Retrofit the boat he owns</div>
+<div style="--c:#FFD23F">{{I:fuel}}Diesel kept as back-up</div>
+<div style="--c:#FF9F9F">{{I:calendar}}Pay per working day</div>
+<div style="--c:#8FD3FF">{{I:swap}}Swap packs at the ghat</div>
+<div style="--c:#C9B8FF">{{I:users}}Shop kept by the community</div>
+</div>
+<div class="cmpw"><table class="cmp"><thead><tr><th></th><th class="us">Shurjo Ghat<small style="color:#E7DFFF">our plan</small></th><th>SREDA-UNDP solar boats</th><th>ASOBO, Kenya</th><th>Aditya, Kerala</th></tr></thead><tbody>
+<tr><td>Fits boats people already own</td><td class="us"><span class="m y">✓</span></td><td><span class="m n">✗</span><small>new fibre boats</small></td><td><span class="m y">✓</span></td><td><span class="m n">✗</span><small>purpose-built ferry</small></td></tr>
+<tr><td>Diesel engine kept as back-up</td><td class="us"><span class="m y">✓</span></td><td><span class="m y">✓</span><small>solar-diesel hybrid</small></td><td><span class="m n">✗</span><small>replaces the outboard</small></td><td><span class="m n">✗</span><small>solar-electric only</small></td></tr>
+<tr><td>Pay per working day, little upfront</td><td class="us"><span class="m y">✓</span></td><td><span class="m n">✗</span><small>boat is bought</small></td><td><span class="m y">✓</span><small>daily and monthly rental</small></td><td><span class="m n">✗</span><small>state-bought</small></td></tr>
+<tr><td>Packs charged and swapped at a ghat shop</td><td class="us"><span class="m y">✓</span></td><td><span class="m u">–</span></td><td><span class="m y">✓</span></td><td><span class="m u">–</span></td></tr>
+<tr><td>Charging shop kept by the community</td><td class="us"><span class="m y">✓</span><small>planned</small></td><td><span class="m u">–</span></td><td><span class="m n">✗</span><small>company-run</small></td><td><span class="m n">✗</span><small>state-run</small></td></tr>
+<tr><td>Built for Bangladesh rivers and rules</td><td class="us"><span class="m y">✓</span></td><td><span class="m y">✓</span></td><td><span class="m n">✗</span></td><td><span class="m n">✗</span></td></tr>
+<tr><td>Money released stage by stage</td><td class="us"><span class="m y">✓</span></td><td><span class="m u">–</span></td><td><span class="m u">–</span></td><td><span class="m u">–</span></td></tr>
+</tbody></table></div>
+<div class="legend"><span><span class="m y" style="display:inline-grid;place-items:center;border-radius:50%;background:#12A66A;color:#fff;font-weight:800">✓</span>yes</span><span><span class="m n" style="display:inline-grid;place-items:center;border-radius:50%;background:#FFD9D4;color:#B3261E;font-weight:800">✗</span>no</span><span><span class="m u" style="display:inline-grid;place-items:center;border-radius:50%;background:#E7ECEF;color:#6B7B85;font-weight:800">–</span>not reported in what we found</span><span>Sources {{S:N3,17,29,16,32,L2,N4,O1}}</span></div>
+<div class="note2">{{I:alert}}<div><b>Fair warning.</b> This compares published designs, not results. ASOBO is the closest match and has years of operation we do not. Our column is a plan: nothing is built yet, and the search was desk-based, so a project we missed could change a cell.</div></div>
+</div>
+</div></section>
+
+<section class="band" id="engineering"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--sky)">{{I:ruler}}</span><span>Drawn to scale, wired on paper</span></h2>
+<p class="lead">The retrofit and the shop roof are modelled in 3D and drawn as dimensioned sheets, so every number in the plan has a place to check it. These are concept drawings for the competition, to be reviewed by a naval architect and a structural engineer before anything is built.</p>
+<div class="facts"><span>Roof array: 8 panels, 15° tilt, true south</span><span>Row gap 0.84 m at the 21 December 9 am worst case {{S:54,O1}}</span><span>Boat: 9.1 m reference hull, +97 kg (6.9%) with the retrofit {{S:13,14,O1}}</span><span>Open formats: DXF, STEP, STL</span></div>
+<div class="eng">
+<figure><img class="zoom" src="{{IMG:cad_station}}" alt="3D model of the shop roof array: two rows of four panels on steel posts at a fixed tilt" loading="lazy"><figcaption><b>Shop roof array, 3D.</b> Eight 615 Wp panels in two rows, tilted 15° to the south on steel posts.</figcaption></figure>
+<figure><img class="zoom" src="{{IMG:cad_boat}}" alt="3D model of the retrofitted country boat with solar canopy, battery cradle and electric long-tail motor" loading="lazy" style="object-position:center"><figcaption><b>Retrofitted boat, 3D.</b> Canopy with 4 x 100 Wp, battery cradle, helm console and a second long-tail leg for the electric motor. Hull lines are indicative until a real boat is surveyed.</figcaption></figure>
+<figure class="wide"><img class="zoom" src="{{IMG:sheet_shadow}}" alt="Drawing sheet SG-S3 showing the clear gap between solar panel rows at the winter-solstice worst case" loading="lazy"><figcaption><b>Sheet SG-S3, shadow distance.</b> At 9 am on 21 December the sun is 26.7° above the horizon, so the front row's shadow needs 0.84 m of clear gap before the back row. Click to enlarge.</figcaption></figure>
+<figure class="wide"><img class="zoom" src="{{IMG:sheet_boat}}" alt="Drawing sheet SG-B1 general arrangement of the retrofitted boat in side elevation and plan" loading="lazy"><figcaption><b>Sheet SG-B1, boat general arrangement.</b> Side elevation and plan with the parts list and cable routes.</figcaption></figure>
+<figure class="wide"><img class="zoom" src="{{IMG:circ_boat}}" alt="Wiring diagram of the boat: canopy solar, MPPT, two LiFePO4 packs, controller, motor and 12 V loads" loading="lazy"><figcaption><b>Sheet SG-E1 (rev B), boat wiring.</b> Four canopy panels in series into a 150 V MPPT, two 51.2 V packs in parallel with a fuse each, a 50 A main breaker, key isolator with pre-charge, a controller limited to 45 A, and a numbered component schedule. The diesel engine stays on its own separate leg. Pictures are original drawings; reference parts and sources are in the repository (circuit/COMPONENTS.md).</figcaption></figure>
+<figure class="wide"><img class="zoom" src="{{IMG:circ_shop}}" alt="Single-line diagram of the charging shop: grid, net meter, distribution board, 20 chargers and the roof solar array" loading="lazy"><figcaption><b>Sheet SG-E2 (rev B), shop single-line.</b> Net-metered grid supply, a 5 kW inverter on the 4.92 kWp roof array and 20 chargers split across three phases, with a numbered component schedule. Pictures are original drawings; reference parts and sources are in the repository (circuit/COMPONENTS.md).</figcaption></figure>
+</div>
+<p class="srcline">Sources for the drawings: components and datasheets {{S:46,47,49,50,59,T2,T3,T4,T5,T6}}; sizes and loads {{S:O1}}; a prospective solar supplier {{S:20}}. Similar electric retrofits already run for small fishing boats in Kenya {{S:16,32}} and in Africa more widely {{S:15}}.</p>
+<p class="mapnote">Drawing files, the 3D models and the Python used to generate them are in the project repository: <a href="https://github.com/Sajid-300/shurjo-ghat">github.com/Sajid-300/shurjo-ghat</a>.</p>
+</div></section>
+
+<style>
+.pass{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}.pass>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.pass small{font-size:13px;letter-spacing:.04em;color:var(--teal);font-weight:600}.row{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-top:10px}.row b{white-space:nowrap}
+.meter{height:12px;border-radius:6px;margin-top:6px}.save{font:700 26px/1.2 'Space Grotesk',sans-serif;color:var(--green);margin-top:14px}
+.day{margin-top:32px;border-left:3px solid var(--amber);padding-left:18px;display:flex;flex-direction:column;gap:10px}.day div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;font-size:15px}.day b{color:var(--green);white-space:nowrap}
+@media (max-width:760px){.pass{grid-template-columns:minmax(0,1fr)}.day div{grid-template-columns:minmax(0,1fr);gap:0}}
+</style>
+<section class="band alt" id="market"><div class="wrap">
+<span class="eyebrow" style="--c:#FF7A00">{{I:store}}Go-to-market</span>
+<h2 class="ih"><span class="ib" style="--c:#FF7A00">{{I:map}}</span><span>How the first boatman joins, and how packs reach the ghat</span></h2>
+<p class="lead">One ghat, two boats, then twelve. We win trust at the water's edge before we ask for money.</p>
+<div class="jr">
+<div style="--c:#FF5C4D"><span class="ib" style="--c:#FF5C4D">{{I:eye}}</span><b>See</b><span class="s">A neighbour's boat at the ghat</span></div>
+<div style="--c:#FFA800"><span class="ib" style="--c:#FFA800;color:#15212B">{{I:users}}</span><b>Trust</b><span class="s">Ghat committee and local leaders vouch</span></div>
+<div style="--c:#1E88FF"><span class="ib" style="--c:#1E88FF">{{I:wrench}}</span><b>Fit</b><span class="s">Kit fitted at the ghat by a local technician</span></div>
+<div style="--c:#12A66A"><span class="ib" style="--c:#12A66A">{{I:calendar}}</span><b>Pay</b><span class="s">Daily Pass, only on working days</span></div>
+<div style="--c:#6B47F0"><span class="ib" style="--c:#6B47F0">{{I:swap}}</span><b>Swap</b><span class="s">Fresh pack at the shop in minutes</span></div>
+</div>
+<div class="tiles4">
+<div style="--c:#FFD23F">{{I:fish}}<big>Tk 150</big><small>a fishing boatman keeps each day after a Tk 300 pass {{S:O1}}</small></div>
+<div style="--c:#8FD3FF">{{I:ferry}}<big>Tk 104</big><small>a ferryman keeps each day after a Tk 240 pass; the pass is 70% of the measured saving {{S:O1,18,29}}</small></div>
+<div style="--c:#7FE0C0">{{I:store}}<big>Ferries first</big><small>Ferry ghats are leased by the Upazila Parishad, so one conversation reaches several boats {{S:19}}</small></div>
+<div style="--c:#FFB3D1">{{I:shield}}<big>Pilot gate</big><small>No money for the next stage until the last one is measured and passed {{S:O1}}</small></div>
+</div>
+<div class="note2">{{I:alert}}<div><b>To prove in the pilot:</b> that boatmen trust a stranger's pack, and that local leaders will vouch. Both are untested; the plan only says how we will find out.</div></div>
+
+<div class="fun" style="margin-top:40px">
+<span class="eyebrow" style="--c:#0791A5">{{I:package}}Supply chain</span>
+<h3>From a supplier's listing to a boat on the river</h3>
+<div class="chain dk">
+<div style="--c:#6B47F0">{{I:package}}<b>Suppliers</b>LFP packs, motor kits, panels, bought on listed prices {{S:21,38,42,39,46,49}}</div>
+<div style="--c:#1E88FF">{{I:doc}}<b>Quotes</b>Firm quotes only once funded; kit price tested up to Tk 55,000 {{S:O1}}</div>
+<div style="--c:#0791A5">{{I:store}}<b>Ghat shop</b>Charge, test and track every pack with GPS {{S:O1}}</div>
+<div style="--c:#12A66A">{{I:boat}}<b>Boats</b>Swap packs in minutes; diesel stays on board</div>
+<div style="--c:#E69500">{{I:leaf}}<b>Second life</b>Used packs resold for home storage, 10% of value assumed {{S:O1}}</div>
+</div>
+<div class="pills" style="margin-top:14px"><span>{{I:wrench}}Technician training: Grameen Shakti has 34 centres and 23,000 trained technicians {{S:61}}</span><span>{{I:store}}Prospective supplier: Greenery Energy Solutions {{S:20}}</span><span class="stamp" style="margin:0">{{I:lock}}Prospective, not contacted</span></div>
+</div>
+</div></section>
+
+<section class="band" id="model"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:#E69500">{{I:coins}}</span><span>Pay only on the days you sail</span></h2>
+<p class="lead">No upfront cost. A Daily Pass covers the whole retrofit, battery swaps, repairs and insurance. We own the batteries, so the battery risk stays with us {{S:O1}}.</p>
+<div class="pass">
+<div><small>FISHING BOAT · TK 300 A DAY</small>
+<div class="row"><span>Diesel today (4.5 L)</span><b>Tk 608</b></div><div class="meter" style="width:100%;background:#9DB8B6"></div>
+<div class="row"><span>Pass + 1.35 L diesel − upkeep saved</span><b>Tk 457</b></div><div class="meter" style="width:75%;background:var(--green)"></div>
+<p class="save">Saves Tk 150 a day</p><p class="srcline">{{S:1,2,26,O1}}</p></div>
+<div><small>FERRY · UP TO TK 240 A DAY</small>
+<div class="row"><span>Diesel today (3 L)</span><b>Tk 405</b></div><div class="meter" style="width:100%;background:#9DB8B6"></div>
+<div class="row"><span>Pass + 0.6 L diesel − upkeep saved</span><b>Tk 301</b></div><div class="meter" style="width:74%;background:var(--green)"></div>
+<p class="save">Saves Tk 104 a day</p><p class="srcline">{{S:18,29,O1}}</p></div>
+</div>
+<div class="pass">
+<div style="background:var(--tint);border:0"><b>Fair price for every ferry.</b> A 2-week diesel diary sets each ferry's pass at 70% of its measured saving, capped at Tk 240. Ferries under 2 L a day do not join.</div>
+<div style="background:var(--tint);border:0"><b>Or own it.</b> A 36-month EMI at 5%: about Tk 6,200 a month for a fishing kit (Tk 2.06 lakh), Tk 3,300 for a ferry (Tk 1.10 lakh) {{S:O1}}.</div>
+</div>
+<div class="vizrow">
+<figure class="vizcard" style="--c:var(--sky);"><div class="vizhead"><b><span class="ib" style="--c:var(--sky)">{{I:fish}}</span>Who keeps the saving: a fishing boat</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="keepF"></div><figcaption>Diesel at Tk 135 {{S:1,2}}, 4.5 L a day {{S:26}}, 70% replaced and Tk 25 upkeep saved are the plan figures {{S:O1}}.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--teal);"><div class="vizhead"><b><span class="ib" style="--c:var(--teal)">{{I:ferry}}</span>Who keeps the saving: a ferry</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="keepP"></div><figcaption>3 L a day {{S:18,29}}; ferry ghats are leased by the Upazila Parishad {{S:19}}; the pass is 70% of the measured saving, capped at Tk 240 {{S:O1}}.</figcaption></figure>
+</div>
+<figure class="vizcard" style="--c:var(--amber);margin-top:18px"><div class="vizhead"><b><span class="ib" style="--c:var(--amber)">{{I:bolt}}</span>What one kWh at the motor costs, in taka</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="kwh"></div><figcaption>Diesel price series: Tk 100 at the start of 2026, Tk 115, then Tk 135 {{S:1,2}}; 0.428 L of diesel per shaft kWh from the boat model {{S:T1,13,14}}. Battery: pack price {{S:21,38,42,44,45}}, grid tariff {{S:3,31}}, 210 cycles a year over 8 years, 10% resale {{S:O1}}. Change any of these in the Battery pack tab below.</figcaption></figure>
+<h3 style="margin-top:36px">A busy day at the ghat (18 boats, 34 packs)</h3>
+<div class="day">
+<div><b>11 pm-3 am</b><span>18 empty packs charge on cheap off-peak grid power, at most 11 chargers at once {{S:3,31,O1}}</span></div>
+<div><b>5-7 am</b><span>Night boats drop 5 empties; 10 day-boat and 8 ferry packs leave fully charged</span></div>
+<div><b>7-11 am</b><span>Rooftop solar recharges the night-boat packs</span></div>
+<div><b>11 am-2 pm</b><span>Ferries swap a pack in minutes; solar recharges their empties by 4:30 pm</span></div>
+<div><b>4-5 pm</b><span>Night boats collect their charged packs before dusk</span></div>
+<div><b>5-11 pm</b><span>No charging during the evening peak</span></div>
+</div>
+</div></section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:14px;background:var(--card)}th{background:var(--deep);color:#F4F7F2;text-align:left;padding:10px 12px;font-weight:600}td{padding:9px 12px;border-bottom:1px solid var(--line)}td+td,th+th{text-align:right;white-space:nowrap}
+.limits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.limits div{background:light-dark(#FCEBCB,#3A2E12);border-radius:14px;padding:16px;font-size:15px}
+@media (max-width:760px){.limits{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="numbers"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--violet)">{{I:chart}}</span><span>One full ghat, 18 boats</span></h2>
+<p class="lead">Prices are current Bangladesh listings. Half the investment is a 4%, 5-year bank startup loan under Bangladesh Bank's 2025 startup circular {{S:30,63,64,65}}. Plan figures come from the team's workbook {{S:O1}} and the written report {{S:O6}}. Company income tax is counted at 27.5% {{S:28}}. Electricity is priced at the BERC tariffs {{S:3,4,31}}.</p>
+<div class="stats">
+<div class="stat" style="--c:var(--amber)"><span class="ib" style="--c:var(--amber)">{{I:coins}}</span><b>Tk 42.5 lakh</b><span>investment</span></div>
+<div class="stat" style="--c:var(--green)"><span class="ib" style="--c:var(--green)">{{I:trendup}}</span><b>Tk 11.9 lakh</b><span>revenue a year</span></div>
+<div class="stat" style="--c:var(--violet)"><span class="ib" style="--c:var(--violet)">{{I:chart}}</span><b>Tk 7.2 lakh</b><span>EBITDA a year (61%)</span></div>
+<div class="stat" style="--c:var(--coral)"><span class="ib" style="--c:var(--coral)">{{I:clock}}</span><b>6.4 years</b><span>payback after tax (5.9 before)</span></div>
+<div class="stat" style="--c:var(--sky)"><span class="ib" style="--c:var(--sky)">{{I:shield}}</span><b>1.51x</b><span>loan cover</span></div>
+<div class="stat" style="--c:var(--teal)"><span class="ib" style="--c:var(--teal)">{{I:wallet}}</span><b>Tk 2.1 lakh</b><span>cash a year after loan and tax</span></div>
+</div>
+<div class="vizrow">
+<figure class="vizcard" style="--c:var(--amber);"><div class="vizhead"><b><span class="ib" style="--c:var(--amber)">{{I:coins}}</span>Where the Tk 42.5 lakh goes</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="invest"></div><figcaption>Investment for one full ghat. Prices come from shop listings: packs {{S:21,22,38,42,44,45}}, drive kits {{S:23,39,46,47}} (dollar prices at about Tk 123 {{S:43}}), canopy solar {{S:57,58,59}}, shop solar {{S:24,49,50,51,52,53}}. Chargers, fit-out, tracking, launch costs and the 8% contingency are team estimates {{S:O1}}.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--green);"><div class="vizhead"><b><span class="ib" style="--c:var(--green)">{{I:trendup}}</span>Where the Tk 11.9 lakh a year comes from</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="revenue"></div><figcaption>Daily Pass revenue of a full ghat: 10 fishing boats and 8 ferries. Pass prices and operating days are team assumptions, checked against the boats the team counted {{S:O1,26}}. Fishing days allow for the hilsa fishing bans {{S:10,11,12}}.</figcaption></figure>
+</div>
+<h3 style="margin-top:36px">Tested against bad news</h3>
+<div class="scroll"><table>
+<thead><tr><th>Case (full ghat)</th><th>Payback after tax</th><th>Loan cover</th></tr></thead>
+<tbody>
+<tr><td><b>Base plan</b></td><td><b>6.4 years</b></td><td><b>1.51x</b></td></tr>
+<tr><td>Every ferry burns only 2 L of diesel a day</td><td>7.7 years</td><td>1.20x</td></tr>
+<tr><td>Only 6 of 8 ferries join</td><td>6.7 years</td><td>1.43x</td></tr>
+<tr><td>No ferries at all (10 fishing boats)</td><td>8.5 years</td><td>1.06x</td></tr>
+<tr><td>Battery packs 17% dearer (Tk 27,000/kWh)</td><td>6.9 years</td><td>1.38x</td></tr>
+<tr><td>Loan at 8% instead of 4%</td><td>6.4 years</td><td>1.35x</td></tr>
+<tr><td>Seven things go wrong at once (stress test)</td><td>7.9 years</td><td>1.15x</td></tr>
+</tbody></table></div>
+<figure class="vizcard" style="--c:var(--coral);margin-top:18px"><div class="vizhead"><b><span class="ib" style="--c:var(--coral)">{{I:clock}}</span>Payback after tax, in years, in each test</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="payback"></div><figcaption>Every case stays inside the 8-year battery life except having no ferries at all. From the Stress Test and Downside Cases sheets {{S:O1}}; loan terms {{S:30,63,65}}.</figcaption></figure>
+<h3 style="margin-top:36px">{{I:chart}}Twelve years of cash, one ghat</h3>
+<div class="vizrow one">
+<figure class="vizcard" style="--c:#6B47F0"><div class="vizhead"><b><span class="ib" style="--c:#6B47F0">{{I:chart}}</span>Cash each year and the running total, Tk lakh</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="cash12"></div><figcaption>From the workbook's 12-Year View sheet {{S:O1}}: the same earnings every year, tax paid, and every replacement paid in cash when it falls due. The running total turns positive only in year 12, so this pays back the investment and not much more. Leftover value of the roof solar and newer hardware is counted at year 12.</figcaption></figure>
+</div>
+<h3 style="margin-top:30px">{{I:wrench}}What moves the payback most</h3>
+<div class="vizrow one">
+<figure class="vizcard" style="--c:var(--coral)"><div class="vizhead"><b><span class="ib" style="--c:var(--coral)">{{I:clock}}</span>Years to pay back after tax, one change at a time</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="tornado"></div><figcaption>Computed with our model, changing one input and holding the rest {{S:O1}}. Diesel price is not on the chart because the Daily Pass is fixed, so it does not move our payback; it decides whether the boatman keeps saving.</figcaption></figure>
+</div>
+<div class="cta"><a href="#" id="dl-wb">{{I:doc}}Download the workbook (19 sheets, .xlsx)</a></div>
+<p class="pnote">Includes the Ghat Economics, 12-Year View, Sensitivity, Monthly Cash Flow, Stress Test and Risk Simulation sheets.</p>
+<script type="text/plain" id="wbdata">{{XLSX}}</script>
+<script>
+document.getElementById('dl-wb').addEventListener('click',function(e){e.preventDefault();try{var b=atob(document.getElementById('wbdata').textContent.trim()),n=b.length,u=new Uint8Array(n);for(var i=0;i<n;i++)u[i]=b.charCodeAt(i);var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([u],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));a.download='Shurjo_Ghat_Greenovation_Model.xlsx';document.body.appendChild(a);a.click();a.remove();}catch(x){console.error(x);}});
+</script>
+<div class="limits">
+<div><b>Boatmen keep saving</b> unless diesel drops below Tk 87 a litre (today Tk 135) or the battery replaces under 45% of diesel (plan: 70%) {{S:1,2,O1}}.</div>
+<div><b>10,000 random runs:</b> median payback 6.8 years; 70% pay back within 7 years, inside the 8-year battery life {{S:O1}}.</div>
+</div>
+<p style="margin-top:16px;font-size:14px;color:var(--soft)">Honest limits: the 12-year project return is about 5% (2.3% if packs last only 6 years), and after tax and the full battery-replacement reserve the stress-case cover is 0.62x. This is a climate service built to pay its own way, not a high-return venture.</p>
+</div></section>
+
+<section class="band" id="stakeholders"><div class="wrap">
+<span class="eyebrow" style="--c:#FF5C4D">{{I:users}}Stakeholder decision matrix</span>
+<h2 class="ih"><span class="ib" style="--c:#FF5C4D">{{I:target}}</span><span>Who can say yes, who can say no</span></h2>
+<p class="lead">We found them by asking nine questions. Tap a question to light up the people it points to; tap a dot to see what they decide.</p>
+<span class="stamp">{{I:lock}}Desk mapping. Nobody contacted yet.</span>
+<div class="qs" id="stk-q"></div>
+<div class="pi"><div class="pig" id="stk-grid" aria-label="Influence and interest grid"><div class="q q1">Keep satisfied</div><div class="q q2">Manage closely</div><div class="q q3">Monitor</div><div class="q q4">Keep informed</div><span class="ax axx">Interest in the project →</span><span class="ax axy">Power over the outcome →</span></div>
+<aside class="sdet" id="stk-det" aria-live="polite"></aside></div>
+<div class="leg" id="stk-leg"></div>
+<h3 style="margin-top:34px">Who decides what</h3>
+<div class="dm" id="stk-dm"></div>
+<div class="legend"><span><span class="l D" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;color:#fff;background:#FF5C4D;font-weight:800;font-size:12px">D</span> decides</span><span><span class="l A" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#FFA800;color:#15212B;font-weight:800;font-size:12px">A</span> approves</span><span><span class="l C" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;color:#fff;background:#1E88FF;font-weight:800;font-size:12px">C</span> consulted</span><span><span class="l I" style="display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#D3DCE1;color:#51626C;font-weight:800;font-size:12px">I</span> informed</span></div>
+<p class="note2" style="margin-top:14px">{{I:alert}}<span>Positions on the grid and the letters are our reading of the rules and sources listed, not what these bodies have told us. The pilot is where we confirm each one.</span></p>
+</div></section>
+<script>
+(function(){
+var Q=[['pay','Who pays?','wallet','#12A66A'],['decide','Who decides yes or no?','flag','#FF5C4D'],['block','Who can block us?','lock','#B3261E'],['benefit','Who benefits?','trendup','#0791A5'],['harm','Who could be harmed?','alert','#FF7A00'],['rules','Who writes the rules?','doc','#6B47F0'],['supply','Who supplies us?','package','#1E88FF'],['fund','Who funds us?','coins','#E69500'],['trust','Who must trust us?','eye','#F0468C']];
+var CAT={users:['#12A66A','Boat people'],rules:['#6B47F0','Rules and approvals'],money:['#E69500','Money'],supply:['#1E88FF','Supply and skills'],people:['#FF5C4D','Community and place']};
+var S=[
+{n:1,name:'Fishing boatmen and owners',ic:'fish',cat:'users',x:92,y:70,q:['pay','benefit','trust'],dec:'Join or not, and pay the Daily Pass',want:'A lower fuel bill, no theft, no flat battery',risk:'Nobody joins',how:'Start with one boat; keep a logbook; pass only on working days',st:'Pilot',src:'{{S:26,O7,O1}}'},
+{n:2,name:'Ferry owners and the ghat lessee',ic:'ferry',cat:'users',x:80,y:78,q:['pay','decide','block','benefit'],dec:'Whether a ferry joins; whether swaps are allowed at the leased ghat',want:'Steady fuel savings',risk:'The lessee blocks the shop',how:'Pass is 70% of the measured saving; talk to the lessee early',st:'Pilot',src:'{{S:19,18,29,O1}}'},
+{n:3,name:'Ghat and Bazar committee',ic:'home',cat:'people',x:62,y:82,q:['decide','block','trust'],dec:'Land and space for the shop',want:'A safe shop, local jobs, no fire',risk:'No site',how:'Show the safety plan; hire a local technician',st:'Pilot',src:'{{S:O1,O4}}'},
+{n:4,name:'Upazila Parishad, Dumki',ic:'flag',cat:'rules',x:35,y:72,q:['rules','block','decide'],dec:'Leases the ferry ghats',want:'Fee income, safe ferries',risk:'Lease terms change',how:'Keep informed; work through the lessee',st:'Phase 2',src:'{{S:19,12}}'},
+{n:5,name:'Department of Shipping and BIWTA',ic:'shield',cat:'rules',x:22,y:60,q:['rules','block'],dec:'Boat rules. Wooden boats up to 16 HP are exempt',want:'Safe boats',risk:'A survey is demanded',how:'Confirm the exemption in writing before launch',st:'Before pilot',src:'{{S:35,O1}}'},
+{n:6,name:'Power distributor and SREDA',ic:'plug',cat:'rules',x:28,y:84,q:['rules','decide','block'],dec:'Grid connection and net metering',want:'A safe, approved connection',risk:'Delay, or no net metering',how:'Apply early; 5 kWp sits inside the guideline',st:'Phase 2',src:'{{S:55,66}}'},
+{n:7,name:'BERC and Power Division',ic:'doc',cat:'rules',x:14,y:74,q:['rules','decide'],dec:'Charging-station approval and tariff class',want:'Approved stations at the right tariff',risk:'Wrong tariff class',how:'Apply under the EV charging guideline; ask about swapping',st:'Before pilot',src:'{{S:5,31,36,37}}'},
+{n:8,name:'Banks and Bangladesh Bank',ic:'coins',cat:'money',x:64,y:64,q:['fund','decide'],dec:'The startup loan, at up to 4%',want:'Loan cover of at least 1.2x',risk:'A worse rate or shorter term',how:'Stage gates; show loan cover each stage',st:'Phase 2',src:'{{S:30,63,65,O1}}'},
+{n:9,name:'Grants and prizes',ic:'award',cat:'money',x:78,y:56,q:['fund'],dec:'Pilot money',want:'Proof and clear metrics',risk:'No pilot money',how:'Apply for pilot grants; report each gate',st:'Funding',src:'{{S:40,41}}'},
+{n:10,name:'Pack and kit suppliers',ic:'package',cat:'supply',x:70,y:38,q:['supply'],dec:'Price, warranty and delivery',want:'Orders and prompt payment',risk:'Dear or poor packs',how:'Firm quotes once funded; test every pack',st:'Pilot',src:'{{S:20,21,38,42}}'},
+{n:11,name:'Grameen Shakti',ic:'wrench',cat:'supply',x:56,y:30,q:['supply','trust'],dec:'Whether to share technicians and training',want:'Work that fits its solar business',risk:'No trained technician',how:'Ask for training. Prospective only',st:'Phase 2',src:'{{S:60,61}}'},
+{n:12,name:'Fish traders and aratdars',ic:'store',cat:'people',x:38,y:46,q:['block','trust'],dec:'Credit to boatmen, to check',want:'Boats out on time',risk:'Pull boatmen back to diesel',how:'Ask at the pilot. Not yet verified',st:'Pilot',src:''},
+{n:13,name:'River and fisher families',ic:'waves',cat:'people',x:88,y:18,q:['harm','benefit'],dec:'Nothing, but they live with the oil and noise',want:'Clean water, fish, quiet',risk:'Oil and noise stay',how:'Report oil kept out; keep packs out of the river',st:'Always',src:'{{S:L11,L12}}'},
+{n:14,name:'Fire service and insurer',ic:'alert',cat:'rules',x:20,y:30,q:['rules','harm'],dec:'Whether the shop can be insured',want:'Racks, detectors, extinguishers',risk:'No cover',how:'Follow the shop safety plan',st:'Before pilot',src:'{{S:O1}}'}];
+var MX=[['B',1,'fish','Boatmen'],['F',2,'ferry','Ferry and lessee'],['G',3,'home','Ghat committee'],['U',4,'flag','Upazila'],['S',5,'shield','Shipping dept'],['P',6,'plug','Power and SREDA'],['R',7,'doc','BERC'],['K',8,'coins','Banks']];
+var DEC=[['Where the swap shop stands',{3:'D',4:'C',1:'C',2:'C',6:'I'},'{{S:O1}}'],['Connect the roof to the grid',{6:'D',7:'A',3:'I'},'{{S:55,66}}'],['Approve a charging and swap shop',{7:'D',6:'C',4:'I'},'{{S:36,37,5}}'],['Fit an electric leg to a boat',{5:'D',1:'C',2:'I'},'{{S:35}}'],['Join and pay the Daily Pass',{1:'D',2:'D',3:'C',4:'I'},'{{S:O1}}'],['Ferry ghat access and fees',{4:'D',2:'C',1:'I'},'{{S:19}}'],['Loan and grant money for the build',{8:'D',3:'I',4:'I'},'{{S:30,63,65,40,41}}']];
+var $=function(s){return document.querySelector(s)};function ic(n){return '<svg class="ic" aria-hidden="true"><use href="#i-'+n+'"/></svg>'}
+var qa=null,sel=null;
+$('#stk-q').innerHTML=Q.map(function(q){return '<button type="button" data-q="'+q[0]+'" style="--c:'+q[3]+'">'+ic(q[2])+q[1]+'</button>'}).join('');
+var g=$('#stk-grid');S.forEach(function(s){var d=document.createElement('div');d.className='dot';d.style.cssText='left:'+s.x+'%;top:'+(100-s.y)+'%;--c:'+CAT[s.cat][0];d.textContent=s.n;d.setAttribute('role','button');d.tabIndex=0;d.title=s.name;d.dataset.n=s.n;g.appendChild(d)});
+$('#stk-leg').innerHTML=Object.keys(CAT).map(function(k){return '<span><i style="background:'+CAT[k][0]+'"></i>'+CAT[k][1]+'</span>'}).join('');
+function det(s){var tags=s.q.map(function(k){return '<span>'+Q.filter(function(q){return q[0]===k})[0][1]+'</span>'}).join('');
+$('#stk-det').innerHTML='<h3><span class="ib" style="--c:'+CAT[s.cat][0]+'">'+ic(s.ic)+'</span><span>'+s.n+'. '+s.name+'</span></h3><div class="tagrow">'+tags+'</div><dl><dt>'+ic('flag')+'Decides</dt><dd>'+s.dec+'</dd><dt>'+ic('target')+'Wants</dt><dd>'+s.want+'</dd><dt>'+ic('alert')+'If ignored</dt><dd>'+s.risk+'</dd><dt>'+ic('check')+'We do</dt><dd>'+s.how+'</dd><dt>'+ic('calendar')+'When</dt><dd>'+s.st+' '+s.src+'</dd></dl>'}
+function paint(){[].forEach.call(g.querySelectorAll('.dot'),function(d){var s=S[+d.dataset.n-1];d.classList.toggle('dim',!!qa&&s.q.indexOf(qa)<0);d.classList.toggle('sel',sel===s.n)});[].forEach.call(document.querySelectorAll('#stk-q button'),function(b){b.classList.toggle('on',b.dataset.q===qa)})}
+$('#stk-q').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;qa=qa===b.dataset.q?null:b.dataset.q;paint()});
+g.addEventListener('click',function(e){var d=e.target.closest('.dot');if(!d)return;sel=+d.dataset.n;det(S[sel-1]);paint()});
+g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){var d=e.target.closest('.dot');if(d){e.preventDefault();d.click()}}});
+sel=1;det(S[0]);paint();
+var h='<table><thead><tr><th>Decision</th>'+MX.map(function(m){return '<th>'+ic(m[2])+m[3]+'</th>'}).join('')+'<th class="sr">Sources</th></tr></thead><tbody>'+DEC.map(function(r){return '<tr><td>'+r[0]+'</td>'+MX.map(function(m){var v=r[1][m[1]];return '<td>'+(v?'<span class="l '+v+'">'+v+'</span>':'')+'</td>'}).join('')+'<td class="sr">'+r[2]+'</td></tr>'}).join('')+'</tbody></table>';
+$('#stk-dm').innerHTML=h;
+})();
+</script>
+<section class="band alt" id="risk"><div class="wrap">
+<span class="eyebrow" style="--c:#FF7A00">{{I:alert}}Risks and gates</span>
+<h2 class="ih"><span class="ib" style="--c:#FF7A00">{{I:shield}}</span><span>What could go wrong, and what we will measure</span></h2>
+<p class="lead">Ten risks, placed by how likely and how costly. The mitigations come from the model sheets, so each one has a number behind it.</p>
+<div class="heatw"><div class="heat" id="risk-heat"><span class="ax axx">Likelihood →</span><span class="ax axy">Impact →</span></div><div class="rlist" id="risk-list"></div></div>
+<p class="note2">{{I:alert}}<span>Likelihood and impact are the team's judgement on a 1 to 5 scale, not statistics. The payback and cover numbers beside them come from the workbook's downside cases and 10,000-run simulation {{S:O1}}.</span></p>
+<h3 style="margin-top:34px">What we will measure: the gates</h3>
+<div class="kpis">
+<div class="kp" style="--c:#FFA800"><span class="ib" style="--c:#FFA800;color:#15212B">{{I:fuel}}</span><big>65%+</big><span>of diesel replaced, from the logbook</span><em>PILOT GATE</em></div>
+<div class="kp" style="--c:#FFA800"><span class="ib" style="--c:#FFA800;color:#15212B">{{I:calendar}}</span><big>80%</big><span>of working days the pass is paid</span><em>PILOT GATE</em></div>
+<div class="kp" style="--c:#FFA800"><span class="ib" style="--c:#FFA800;color:#15212B">{{I:battery}}</span><big>30 km</big><span>or more on one charge</span><em>PILOT GATE</em></div>
+<div class="kp" style="--c:#FFA800"><span class="ib" style="--c:#FFA800;color:#15212B">{{I:shield}}</span><big>0</big><span>safety incidents</span><em>PILOT GATE</em></div>
+<div class="kp" style="--c:#0791A5"><span class="ib" style="--c:#0791A5">{{I:users}}</span><big>10 of 12</big><span>boats paying, and 4+ waiting</span><em>PHASE 2 GATE</em></div>
+<div class="kp" style="--c:#0791A5"><span class="ib" style="--c:#0791A5">{{I:coins}}</span><big>1.2x</big><span>loan cover or better</span><em>PHASE 2 GATE</em></div>
+<div class="kp" style="--c:#12A66A"><span class="ib" style="--c:#12A66A">{{I:wallet}}</span><big>Tk 80,000</big><span>cash reserve for ban months</span><em>FULL GHAT GATE</em></div>
+<div class="kp" style="--c:#12A66A"><span class="ib" style="--c:#12A66A">{{I:clock}}</span><big>&lt; 7 yr</big><span>payback after tax, tracking</span><em>FULL GHAT GATE</em></div>
+</div>
+<p class="srcline" style="margin-top:12px">Gate values from the Stage Gates sheet {{S:O1}}.</p>
+</div></section>
+<script>
+(function(){
+var R=[
+{n:1,name:'Boatmen do not join or pay',ic:'users',l:3,i:5,h:'Pilot first; pass only on working days; price tested step by step',c:'#FF5C4D'},
+{n:2,name:'Battery fire or theft',ic:'battery',l:2,i:5,h:'LFP only, BMS, GPS in every pack, fire kit, racks 1 m above flood',c:'#FF7A00'},
+{n:3,name:'Fewer ferries join',ic:'ferry',l:3,i:4,h:'6 of 8 ferries: payback 6.7 yr. No ferries at all: 8.5 yr',c:'#1E88FF'},
+{n:4,name:'Working days lost to bans and storms',ic:'storm',l:4,i:3,h:'No fishing, no fee. Ferries run all year. Cash reserve kept',c:'#6B47F0'},
+{n:5,name:'Diesel price falls',ic:'trenddown',l:2,i:3,h:'Boatmen keep saving unless diesel drops below Tk 87 a litre',c:'#E69500'},
+{n:6,name:'Packs cost 17% more',ic:'package',l:3,i:2,h:'Payback 6.9 yr, still inside the 8-year battery life',c:'#12A66A'},
+{n:7,name:'Loan at 8% instead of 4%',ic:'coins',l:2,i:2,h:'Loan cover 1.35x, still above 1.2x',c:'#0791A5'},
+{n:8,name:'Strong tide slows the boat',ic:'waves',l:3,i:2,h:'Switch to diesel against currents of 5 km/h or more',c:'#F0468C'},
+{n:9,name:'Shop approval is slow',ic:'doc',l:3,i:3,h:'Apply before the pilot under the EV charging guideline',c:'#7F56D9'},
+{n:10,name:'Oil or battery waste reaches the river',ic:'drop',l:2,i:3,h:'No lead-acid; used packs resold; bilge pads and a used-oil bin at the shop',c:'#8BD13F'}];
+function col(p){return p>=15?'#FF8A7A':p>=10?'#FFB36B':p>=5?'#FFE08A':'#BFF0CF'}
+var hm=document.getElementById('risk-heat'),cells='';
+for(var im=5;im>=1;im--){for(var li=1;li<=5;li++){var p=im*li;cells+='<div class="cell" style="background:'+col(p)+'" data-l="'+li+'" data-i="'+im+'"><div class="rd"></div></div>'}}
+hm.insertAdjacentHTML('afterbegin',cells);
+R.forEach(function(r){var c=hm.querySelector('.cell[data-l="'+r.l+'"][data-i="'+r.i+'"] .rd');var b=document.createElement('b');b.textContent=r.n;b.title=r.name;b.dataset.n=r.n;c.appendChild(b)});
+var L=document.getElementById('risk-list');
+L.innerHTML=R.map(function(r){return '<div class="r" data-n="'+r.n+'" style="--c:'+r.c+'"><span class="ib" style="--c:'+r.c+'"><svg class="ic" aria-hidden="true"><use href="#i-'+r.ic+'"/></svg></span><div><b>'+r.n+'. '+r.name+'</b><span class="h">'+r.h+'</span></div></div>'}).join('');
+function pick(n){[].forEach.call(document.querySelectorAll('#risk-heat .rd b,#risk-list .r'),function(e){e.classList.toggle('sel',+e.dataset.n===n)})}
+document.getElementById('risk').addEventListener('click',function(e){var t=e.target.closest('[data-n]');if(t&&t.closest('#risk-heat,#risk-list'))pick(+t.dataset.n)});
+})();
+</script>
+
+<style>
+.impact{background:var(--deep);color:#F4F7F2}.impact h2{color:#F4F7F2}.impact .lead{color:#CFE0D5}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}.big b{display:block;font:700 clamp(32px,4vw,48px)/1 'Space Grotesk',sans-serif;color:var(--amber);white-space:nowrap}.big span{font-size:15px;color:#D5E5DA}
+.goods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}.goods div{border:1px solid #2E6A4B;border-radius:14px;padding:16px;font-size:14px;color:#D5E5DA}.goods h3{color:#F4F7F2;font-size:17px;margin-bottom:6px}
+.sdg{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.sdg span{background:#F4F7F2;color:#0B3F26;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+@media (max-width:860px){.goods{grid-template-columns:repeat(2,minmax(0,1fr))}.big{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band impact" id="impact"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:#8BD13F">{{I:leaf}}</span><span>Cleaner rivers, steadier incomes</span></h2>
+<p class="lead">Per ghat, every year. CO2 is estimated operational emissions avoided, net of the grid power used (official 0.62 kg/kWh factor {{S:25}}), not lifecycle savings.</p>
+<div class="big">
+<div style="--c:#8FD3FF">{{I:fuel}}<b>12,218 L</b><span>of diesel no longer burned {{S:26,O1}}</span></div>
+<div style="--c:#FFB3D1">{{I:leaf}}<b>28 t</b><span>of CO2 avoided {{S:25,O1}}</span></div>
+<div style="--c:#FFD23F">{{I:sun}}<b>42%</b><span>of charging from rooftop solar {{S:54,O1}}</span></div>
+</div>
+<div class="goods">
+<div><h3><span class="ib" style="--c:#4FD6E6;color:#06261A">{{I:drop}}</span>Less pollution</h3>Less exhaust, noise, fuel and engine oil in the Payra, where families depend on hilsa and other fish.</div>
+<div><h3><span class="ib" style="--c:#8BD13F;color:#06261A">{{I:battery}}</span>No lead, no acid</h3>LiFePO4 batteries only, owned and maintained by us, so no lead-acid waste reaches the riverbank.</div>
+<div><h3><span class="ib" style="--c:#FFD23F;color:#06261A">{{I:shield}}</span>Fuel-shock shield</h3>Fishermen save Tk 150 a day and ferrymen Tk 104, and keep saving unless diesel falls below Tk 87.</div>
+<div><h3><span class="ib" style="--c:#8FD3FF;color:#06261A">{{I:waves}}</span>Coastal resilience</h3>Diesel stays as backup, packs sit above flood level and leave on cyclone signals, and no one goes into debt.</div>
+</div>
+<p style="margin-top:28px;color:#D5E5DA">If five ghats open by year 5: <b style="color:#F4F7F2">84 boats</b>, <b style="color:#F4F7F2">53,000 litres</b> of diesel and <b style="color:#F4F7F2">123 tonnes</b> of CO2 avoided that year {{S:O1,25}}.</p>
+<div class="sdgs">
+<div class="sgu"><img src="{{IMG:sdg_07}}" alt="UN Sustainable Development Goal 7: Affordable and clean energy"><p>42% of charging from rooftop solar</p></div>
+<div class="sgu"><img src="{{IMG:sdg_08}}" alt="UN Sustainable Development Goal 8: Decent work and economic growth"><p>A fishing boatman keeps about Tk 150 a day; local technician jobs</p></div>
+<div class="sgu"><img src="{{IMG:sdg_09}}" alt="UN Sustainable Development Goal 9: Industry, innovation and infrastructure"><p>A retrofit kit and a community charging shop</p></div>
+<div class="sgu"><img src="{{IMG:sdg_13}}" alt="UN Sustainable Development Goal 13: Climate action"><p>28 t of CO2 avoided a year at one ghat</p></div>
+<div class="sgu"><img src="{{IMG:sdg_14}}" alt="UN Sustainable Development Goal 14: Life below water"><p>About three quarters less oil reaching the water (modelled)</p></div>
+</div>
+<p class="un-disc">Official UN SDG icons, unaltered {{S:N10}}; indicators from our model {{S:O1}}. The content of this publication has not been approved by the United Nations and does not reflect the views of the United Nations or its officials or Member States. UN Sustainable Development Goals: <a href="https://www.un.org/sustainabledevelopment" target="_blank" rel="noopener">un.org/sustainabledevelopment</a>.</p>
+</div></section>
+
+<section class="band" id="climate"><div class="wrap">
+<span class="eyebrow" style="--c:#12A66A">{{I:cloud}}Simulated impact</span>
+<h2 class="ih"><span class="ib" style="--c:#12A66A">{{I:leaf}}</span><span>Less carbon, cleaner water, living rivers</span></h2>
+<p class="lead">Two new simulations run on the same ghat model as the business case. Carbon is well founded; the oil figures are our assumptions, because nobody has measured country boats.</p>
+<h3 style="margin-top:26px">{{I:cloud}}Decarbonization</h3>
+<div class="vizrow">
+<figure class="vizcard" style="--c:var(--green);"><div class="vizhead"><b><span class="ib" style="--c:var(--green)">{{I:leaf}}</span>One year at one ghat, tonnes of CO2</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="carbonYear"></div><figcaption>Diesel at 2.68 kg CO2 a litre; grid power at 0.62 kg a kWh {{S:25,O1}}. Making the packs {{S:L5}}, panels {{S:L6}} and an allowance for other hardware is counted once.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--teal);"><div class="vizhead"><b><span class="ib" style="--c:var(--teal)">{{I:clock}}</span>Net CO2 over 8 years, tonnes</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="carbonCum"></div><figcaption>Starts below zero: the carbon spent building the kit. It is paid back in about five months of running. The model's design case, 18 boats {{S:O1}}.</figcaption></figure>
+</div>
+<div class="vizrow">
+<figure class="vizcard" style="--c:var(--violet);"><div class="vizhead"><b><span class="ib" style="--c:var(--violet)">{{I:map}}</span>Five-year roll-out, CO2 avoided each year</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="carbonFive"></div><figcaption>One new ghat a year, litres from the Five-Year Plan sheet {{S:O1}}. Year 5 matches the 123 tonnes on the Impact section.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--amber);"><div class="vizhead"><b><span class="ib" style="--c:var(--amber)">{{I:search}}</span>A cross-check: tonnes a boat saves a year</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="carbonCheck"></div><figcaption>UNDP gives about 5.9 t for a passenger boat burning 6.67 L a day {{S:L7,29}}; ours burn 3 to 4.5 L a day, so less each.</figcaption></figure>
+</div>
+<div class="cta"><a href="#lab/carbon">{{I:code}}Try it: change the grid, the fleet, the battery</a></div>
+
+<h3 style="margin-top:44px">{{I:fish}}Water pollution and aquatic life</h3>
+<div class="vizrow">
+<figure class="vizcard" style="--c:var(--coral);"><div class="vizhead"><b><span class="ib" style="--c:var(--coral)">{{I:drop}}</span>Oil reaching the water at one ghat, kg a year</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="oilYear"></div><figcaption>Diesel boats today against the hybrid. The engine stays as back-up, so the oil falls by about three quarters and does not reach zero. Loss shares are assumptions {{S:A2,L10}}.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--sky);"><div class="vizhead"><b><span class="ib" style="--c:var(--sky)">{{I:search}}</span>Where that oil comes from</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="oilSrc"></div><figcaption>Three channels: refuelling spills, lube oil pumped out with the bilge, fuel leaking to the bilge. Inboard discharge rates are not well measured {{S:L10,A2}}.</figcaption></figure>
+</div>
+<div class="vizrow one">
+<figure class="vizcard" style="--c:var(--violet);"><div class="vizhead"><b><span class="ib" style="--c:var(--violet)">{{I:fish}}</span>Oil in the water around six boats at the ghat, mg per litre</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="oilPulse"></div><figcaption>Worst case: one hour's oil from six boats mixes into 50 m³ and all of it dissolves. Lethal level: fathead minnow, 7-day LC50 of diesel, 1.87 mg/L {{S:L8}}; a separate study puts a no-effect level for weathered diesel-range oil at 3.04 mg/L {{S:L9}}. Our caution line is the lethal level divided by 10. Averaged over the whole reach, the tide dilutes it to about 2 µg/L, roughly a thousandth of the lethal level.</figcaption></figure>
+</div>
+<div class="pband">
+<figure><img src="{{IMG:ph_harmony}}" alt="Aerial view of two wooden fishing boats stretching a net across green river water" loading="lazy"><figcaption><b>Two boats, one net</b>Fishing on a Bangladeshi river<span class="cr">Photo: Mahinur11, CC BY-SA 4.0 {{S:P4}}</span></figcaption></figure>
+<figure><img src="{{IMG:ph_jamuna}}" alt="Fishermen casting a large net from a wooden boat on a wide river" loading="lazy"><figcaption><b>Casting a net from a boat</b>Jamuna River<span class="cr">Photo: Frameofashik, CC BY-SA 4.0 {{S:P5}}</span></figcaption></figure>
+<figure><img src="{{IMG:ph_payra}}" alt="The Payra Bridge at Dumki, Patuakhali, lit at night over the river" loading="lazy"><figcaption><b>The Payra River at Dumki</b>Where our pilot boats would run<span class="cr">Photo: Jaad io, CC BY-SA 4.0 {{S:P6}}</span></figcaption></figure>
+</div>
+<div class="aq">
+<div style="--c:#7FE0C0">{{I:fish}}<b>Hilsa, the national fish</b>About 12% of Bangladesh's total fish catch; spawns in freshwater rivers {{S:L11}}</div>
+<div style="--c:#FFD23F">{{I:drop}}<b>Pollution is a known pressure</b>Oil spilled from ships and boats is listed among the causes of river pollution {{S:L12}}</div>
+<div style="--c:#8FD3FF">{{I:waves}}<b>Plankton feeds hilsa</b>Chemical pollution has cut plankton in rivers, a staple food of hilsa {{S:L12}}</div>
+<div style="--c:#FFB3D1">{{I:pin}}<b>The Payra at Dumki</b>Where our pilot boats fish, and where fishing bans apply {{S:12,10,11}}</div>
+</div>
+<div class="note2">{{I:alert}}<div><b>What we do not know.</b> The thresholds are for a lab fish, not hilsa; we found none for hilsa. The oil shares are assumptions until a pilot logs bilge, lube and fuel. A kept diesel engine means the shop still needs bilge pads and a used-oil bin.</div></div>
+<div class="cta"><a href="#lab/water">{{I:code}}Try it: change the boats, the tide, the oil losses</a></div>
+</div></section>
+
+<style>
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}.stages div{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+.stages header{padding:14px 16px;color:#F4F7F2}.stages header b{display:block;font:700 19px 'Space Grotesk',sans-serif}.stages p{padding:14px 16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pills span{background:var(--tint);border-radius:999px;padding:7px 14px;font-size:14px}
+@media (max-width:860px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:520px){.stages{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="roadmap"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--coral)">{{I:flag}}</span><span>Prove it small, then grow</span></h2>
+<p class="lead">Money is released one stage at a time, each after a measured gate. Five ghats by year 5 is a ceiling that moves at the pace funding arrives, not a commitment.</p>
+<div class="stages">
+<div><header style="background:#FF9F1C">{{I:flag}}<b>Pilot</b>2 boats · 4 months · Tk 5.43 lakh</header><p>One fishing boat and one ferry. Gate: at least 65% of diesel replaced (logbook), the pass paid on 80% of days, at least 30 km per charge, no safety incident.</p></div>
+<div><header style="background:#0791A5">{{I:store}}<b>Phase 2</b>12 boats · 6 months · Tk 25.9 lakh new</header><p>The swap shop opens with rooftop solar. Gate: 10 of 12 boats paying, loan covered at least 1.2x, at least 4 boatmen waiting.</p></div>
+<div><header style="background:#0A8F5B">{{I:users}}<b>Full ghat</b>18 boats · 12 months · Tk 12.6 lakh more</header><p>10 fishing boats and 8 ferries. Gate: loan cover at least 1.2x, Tk 80,000 cash reserve, payback tracking under 7 years.</p></div>
+<div><header style="background:#5B3FD9">{{I:map}}<b>Next ghats</b>one a year</header><p>Each run by a trained local operator on commission. Funded 50% by a bank startup loan (4%; up to 8 years allowed, we plan 5) and 50% by grants, Udyog funds or equity.</p></div>
+</div>
+<div class="vizrow one">
+<figure class="vizcard" style="--c:var(--coral);"><div class="vizhead"><b><span class="ib" style="--c:var(--coral)">{{I:flag}}</span>Stage plan: money moves only when the gate is passed</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="ganttStage"></div><figcaption>Durations and money at risk from the Stage Gates sheet {{S:O1}}. Funding routes, none applied for yet: competition prizes, an ICT Division startup grant {{S:40}}, Bangladesh Bank Udyog {{S:41}}, and a 4% startup loan {{S:30,48,63,64,65}}; Green Transformation Fund as back-up {{S:7,8,27}}, with uptake so far low {{S:9}}. Startup tax and VAT rules {{S:33,34}}. The scale is months from the day the grant arrives.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--teal);"><div class="vizhead"><b><span class="ib" style="--c:var(--teal)">{{I:calendar}}</span>Five-year roll-out: one new ghat a year</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="ganttFive"></div><figcaption>Each ghat opens mid-year with 12 boats and grows to 18 the next year, only after the previous one passes its gate. A ceiling that moves with funding, not a promise. Boat counts shown on the bars; Y1 to Y5 mark the end of each year. Five-Year Plan sheet {{S:O1}}.</figcaption></figure>
+<figure class="vizcard" style="--c:var(--violet);"><div class="vizhead"><b><span class="ib" style="--c:var(--violet)">{{I:chart}}</span>What five years add up to</b><button class="replay" type="button">↻ Replay</button></div><div class="viz" data-viz="five"></div><figcaption>Boats, EBITDA after the central team's overhead (negative in year 1) and diesel replaced. Half the investment is a 4% startup loan {{S:30,63}}. Five-Year Plan sheet {{S:O1}}.</figcaption></figure>
+</div>
+<h3 style="margin-top:32px">What the pilot will measure</h3>
+<div class="pills"><span>Share of diesel replaced</span><span>How often boatmen switch to diesel for speed</span><span>Range on the Payra's currents</span><span>Ferry diesel use</span><span>Willingness to pay the full pass</span><span>Battery temperature and wear</span></div>
+</div></section>
+
+<section class="band alt" id="partners"><div class="wrap">
+<span class="eyebrow" style="--c:#6B47F0">{{I:link}}Who could stand beside us</span>
+<h2 class="ih"><span class="ib" style="--c:#6B47F0">{{I:users}}</span><span>Potential partners</span></h2>
+<span class="stamp">{{I:lock}}Prospective, not contacted</span>
+<div class="pcards">
+<div class="pc" style="--c:#FF5C4D"><span class="ib" style="--c:#FF5C4D">{{I:wrench}}</span><b>Grameen Shakti</b><em>SKILLS</em><p>34 technology centres and 23,000 trained technicians; 350+ rooftop solar projects.</p><small>Ask for technician training {{S:60,61}}</small></div>
+<div class="pc" style="--c:#1E88FF"><span class="ib" style="--c:#1E88FF">{{I:package}}</span><b>Greenery Energy Solutions</b><em>SUPPLY</em><p>Exclusive distributor of Lesso Solar in Bangladesh.</p><small>Ask for pack, kit and panel quotes {{S:20}}</small></div>
+<div class="pc" style="--c:#E69500"><span class="ib" style="--c:#E69500">{{I:coins}}</span><b>Banks under the startup scheme</b><em>MONEY</em><p>Startup loans capped at 4%, quarterly; green refinance up to 5% to the borrower.</p><small>Bangladesh Bank circulars {{S:30,63,65,7}}</small></div>
+<div class="pc" style="--c:#12A66A"><span class="ib" style="--c:#12A66A">{{I:award}}</span><b>ICT Division and Bangladesh Bank Udyog</b><em>MONEY</em><p>Startup grants for idea, prototype and pilot stages.</p><small>Pilot grant routes {{S:40,41}}</small></div>
+<div class="pc" style="--c:#6B47F0"><span class="ib" style="--c:#6B47F0">{{I:chart}}</span><b>IDCOL-style lenders</b><em>MODEL</em><p>Fee-for-service finance financed about 84% of installed solar-pump capacity.</p><small>The model we copy {{S:L3,L4}}</small></div>
+<div class="pc" style="--c:#0791A5"><span class="ib" style="--c:#0791A5">{{I:sun}}</span><b>SREDA and the Power Division</b><em>RULES</em><p>Net metering, charging approval, and the earlier solar-boat pilots.</p><small>Guidelines and pilots {{S:55,66,36,17}}</small></div>
+<div class="pc" style="--c:#F0468C"><span class="ib" style="--c:#F0468C">{{I:search}}</span><b>Patuakhali Science and Technology University</b><em>RESEARCH</em><p>The nearest university to the pilot ghat, per our early deck.</p><small>Testing and student technicians {{S:O7}}</small></div>
+<div class="pc" style="--c:#FFA800"><span class="ib" style="--c:#FFA800;color:#15212B">{{I:home}}</span><b>Ghat committee and Upazila Parishad</b><em>PLACE</em><p>Land for the shop, and the ferry ghat leases.</p><small>Our first local talks {{S:19}}</small></div>
+<div class="pc" style="--c:#8BD13F"><span class="ib" style="--c:#8BD13F;color:#15212B">{{I:leaf}}</span><b>Second-life battery buyers</b><em>EXIT</em><p>Used packs resold for home storage; 10% of value assumed.</p><small>Identify buyers in year 7 {{S:O1}}</small></div>
+</div>
+
+<div class="fun" id="press" style="margin-top:46px">
+<span class="eyebrow" style="--c:#FF5C4D">{{I:video}}Read and watch</span>
+<h3>In the press and on video</h3>
+<p class="lead" style="font-size:15px">Link cards only. Each opens the original page in a new tab.</p>
+<div class="lcards">
+<div class="lcard" style="--c:#1E88FF"><span class="lt">{{I:doc}}Article</span><a class="t" href="https://www.tbsnews.net/bangladesh/how-solar-power-changed-life-meghna-fishermen-395062" target="_blank" rel="noopener">How solar power changed the life of Meghna fishermen</a><span class="ls">The Business Standard</span><p>Fishers already trust solar shops on the riverbank.</p><small>{{S:N2}}</small></div>
+<div class="lcard" style="--c:#1E88FF"><span class="lt">{{I:doc}}Article</span><a class="t" href="https://businessinsiderbd.com/economy/news/16657/boats-of-riverine-bangladesh-go-solar-soon-sreda" target="_blank" rel="noopener">Boats of riverine Bangladesh go solar, soon: SREDA</a><span class="ls">Business Insider Bangladesh</span><p>More than 5 lakh boats ply the rivers, most on diesel.</p><small>{{S:N1}}</small></div>
+<div class="lcard" style="--c:#1E88FF"><span class="lt">{{I:doc}}Article</span><a class="t" href="https://news.mongabay.com/2023/06/climate-change-human-pressures-push-bangladeshs-national-fish-into-decline/" target="_blank" rel="noopener">Climate change and human pressures push Bangladesh's national fish into decline</a><span class="ls">Mongabay, 2023</span><p>Pollution is among the pressures on hilsa.</p><small>{{S:L11}}</small></div>
+<div class="lcard" style="--c:#6B47F0"><span class="lt">{{I:doc}}Article</span><a class="t" href="https://www.bairdmaritime.com/?p=205812" target="_blank" rel="noopener">Dutch startup to refit Kenya's small fishing boats with electric motors</a><span class="ls">Baird Maritime</span><p>ASOBO's rent-and-charge model.</p><small>{{S:16}}</small></div>
+<div class="lcard" style="--c:#6B47F0"><span class="lt">{{I:doc}}Article</span><a class="t" href="https://navaltboats.com/blog/aditya-at-9-a-solar-ferry-that-proved-its-case" target="_blank" rel="noopener">ADITYA at 9: a solar ferry that proved its case</a><span class="ls">NavAlt, Kerala</span><p>About 300,000 litres of diesel not used in nine years, by the maker's count.</p><small>{{S:N4}}</small></div>
+<div class="lcard" style="--c:#6B47F0"><span class="lt">{{I:doc}}Article</span><a class="t" href="https://cdkn.org/wp-content/uploads/2019/09/Business-model-brief-solar-boats.pdf" target="_blank" rel="noopener">Business model brief: solar boats</a><span class="ls">CDKN, 2019</span><p>The investment case for solar-diesel boats in Bangladesh.</p><small>{{S:N3}}</small></div>
+<div class="lcard" style="--c:#FF5C4D"><span class="lt">{{I:video}}YouTube</span><a class="t" href="https://www.youtube.com/watch?v=ZTPsxvcuuG4" target="_blank" rel="noopener">Kenya: Electric boats for Lake Victoria</a><span class="ls">Rented motors, training, shore charging</span><p>ASOBO at work with fishers.</p><small>{{S:N5}}</small></div>
+<div class="lcard" style="--c:#FF5C4D"><span class="lt">{{I:video}}YouTube</span><a class="t" href="https://www.youtube.com/watch?v=DbhB_s98uq8" target="_blank" rel="noopener">Electric fishing boats in Kenya's Lake Victoria help cut emissions</a><span class="ls">VOA, 2022</span><p>Rising fuel costs push fishers to electric.</p><small>{{S:N6}}</small></div>
+<div class="lcard" style="--c:#FF5C4D"><span class="lt">{{I:video}}YouTube</span><a class="t" href="https://www.youtube.com/watch?v=SLxvIsXo1-s" target="_blank" rel="noopener">Fisherman swap petrol motors for electric engines</a><span class="ls">BBC News</span><p>Some of Africa's first electric fishing boats.</p><small>{{S:N7}}</small></div>
+<div class="lcard" style="--c:#FF5C4D"><span class="lt">{{I:video}}YouTube</span><a class="t" href="https://www.youtube.com/watch?v=RcpMI2XnVbk" target="_blank" rel="noopener">Solar electric catamaran ship made in Bangladesh</a><span class="ls">IRON, a Bangladeshi solar catamaran</span><p>The country's largest electric boat so far.</p><small>{{S:N8,N9}}</small></div>
+</div>
+</div>
+</div></section>
+
+<section class="band alt" id="scale"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--teal)">{{I:map}}</span><span>From one ghat to a river network</span></h2>
+<p class="lead">Hajirhat is where we count boats and test the model. The same shop-and-swap design can follow the rivers: Barishal on the Kirtankhola, Khulna on the Rupsha, Mongla on the Pasur and Sunamganj on the Surma.</p>
+<p class="mapnote">The four towns are candidates picked from public data to show spread across three divisions. They are not commitments, nobody has counted their small boats, and the Sunamganj haor region needs its own solar and boat study. If every ghat looked like Hajirhat, five ghats would carry 90 boats, 61,000 litres of diesel and 140 t of CO2 a year. The plan above (84 boats by year 5) grows ghat by ghat, so it is a little lower. The Hajirhat pin is the point we placed at the ghat on Google Maps; the four candidate pins are place-level points, not landings.</p>
+<div class="lab" id="mapcontrols"><div class="mapbar">
+<div class="grp"><span>Base map</span><button type="button" data-base="streets" class="on">Streets</button><button type="button" data-base="sat">Satellite</button><button type="button" data-base="light">Light</button></div>
+<div class="grp"><span>Show</span><label class="cb"><input type="checkbox" data-layer="div" checked> Divisions</label><label class="cb"><input type="checkbox" data-layer="riv" checked> Rivers</label><label class="cb"><input type="checkbox" data-layer="route" checked> Roll-out route</label></div>
+<div class="grp"><span>Roll-out</span><input type="range" id="mapwave" min="0" max="4" step="1" value="4" aria-label="Ghats in the roll-out"><output id="mapwave-o"></output><button type="button" id="mapplay">▶ Play roll-out</button></div>
+<div class="grp"><span>Boats per ghat</span><input type="range" id="mapboats" min="6" max="40" step="1" value="18" aria-label="Boats at each candidate ghat"><output id="mapboats-o"></output></div>
+<div class="grp"><button type="button" id="mapadd">＋ Add my own ghat</button><button type="button" id="mapfit">Fit all</button><button type="button" id="mapcsv">Download CSV</button><button type="button" id="mapreset">Reset</button></div>
+</div></div>
+<div id="livemap" role="application" aria-label="Interactive map of the pilot ghat and candidate river-port areas"></div>
+<p class="lab-note" id="mapnote">Scroll the page freely: click the map once to turn on wheel zoom. Click a pin for details; click a row in the table to fly there. The base map needs an internet connection. Boundaries {{S:G1}}, rivers {{S:G2}}, town coordinates {{S:G3}}, pilot pin {{S:O4}}, map tiles {{S:G4}}, map library {{S:G5}}.</p>
+<div class="lab"><div class="mapstats" id="mapstats"></div><div class="scroll" id="maptable"></div></div>
+<div id="mapfail">The live map needs the Leaflet library and an internet connection, and neither could load here. The picture below shows the same scenario.</div>
+<figure id="mapstatic" style="display:none;margin-top:14px"><img class="zoom" src="{{IMG:scale}}" alt="Map of Bangladesh with the pilot ghat and four candidate river-port areas highlighted" loading="lazy" style="aspect-ratio:16/9;object-fit:contain;background:#F6F8FA"><figcaption>Replication scenario, last frame of the scale-up video. Illustrative, not a forecast.</figcaption></figure>
+</div></section>
+
+<section class="band" id="videos"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--rose)">{{I:video}}</span><span>Watch it work</span></h2>
+<p class="lead">Our pitch, four short interview clips, and four simulation videos. The simulation videos need no sound: the captions say what is happening, and every number on screen comes from the model. All play here, and the full-quality files are in the shared Drive folder.</p>
+<h3 style="margin-top:26px">The pitch</h3>
+<div class="vids one"><figure><video controls preload="none" playsinline poster="{{IMG:poster_pitch}}" src="{{VID:v_pitch}}"></video><b>Shurjo Ghat in under three minutes</b><figcaption>The team's pitch video, 2 min 57 s, shown at web quality {{S:O2}}.</figcaption></figure></div>
+<h3 style="margin-top:30px">Interviews</h3>
+<div class="vids iv">
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_iv1_1}}" src="{{VID:iv_1_1}}"></video><b>Interview clip 1</b><figcaption>22 s {{S:O3}}</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_iv1_2}}" src="{{VID:iv_1_2}}"></video><b>Interview clip 2</b><figcaption>25 s {{S:O3}}</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_iv1_3}}" src="{{VID:iv_1_3}}"></video><b>Interview clip 3</b><figcaption>28 s {{S:O3}}</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_iv1_4}}" src="{{VID:iv_1_4}}"></video><b>Interview clip 4</b><figcaption>26 s {{S:O3}}</figcaption></figure>
+</div>
+<h3 style="margin-top:30px">Made from the simulations</h3>
+<div class="vids">
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_C}}" src="{{VID:v_C}}"></video><b>A tidal day on the river</b><figcaption>A 36 km round trip on a normal tide and on a spring tide. On the spring tide the pack runs out and the diesel engine we keep brings the boat home. From the boat model (<code class="inl">simulations/boat_sim.py</code>) {{S:T1,13,14,O1}}. 27 s.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_A}}" src="{{VID:v_A}}"></video><b>A day at the charging shop</b><figcaption>Where every pack is from 23:00 to 23:00, and how much power the chargers draw. Nothing charges in the evening peak. From the pack flow model (<code class="inl">simulations/pack_flow.py</code>) {{S:31,O1}}. 28 s.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_B}}" src="{{VID:v_B}}"></video><b>Roof rows against the winter sun</b><figcaption>The sun moves across 21 December, the lowest of the year, and the shadow of the front row never reaches the back row between 09:00 and 15:00. From the shadow study (<code class="inl">simulations/station_shadow.py</code>) {{S:49,54,O4}}. 24 s.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="{{IMG:poster_scale}}" src="{{VID:v_scale}}"></video><b>From one ghat to a river network</b><figcaption>The pilot at Hajirhat and four candidate river-port areas, if each ghat looked like the pilot. Illustrative, not a forecast. From the map data in the repository {{S:G1,G2,G3,O4}}. 30 s.</figcaption></figure>
+</div>
+</div></section>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<style>
+{{INC:lab/lab.css}}
+</style>
+<section class="band" id="lab"><div class="wrap lab" id="lab-root">
+<h2 class="ih"><span class="ib" style="--c:var(--sky)">{{I:code}}</span><span>Try the simulations yourself</span></h2>
+<p class="lead">Every number in this portfolio comes from a short Python script. Here the same equations run in your browser, so you can change the speed, the tide, the sun, the fleet or the diesel price and watch the answer move. Each tab starts at our design case; the buttons jump to other cases, and the link button saves your settings.</p>
+<div class="lab-tabs" role="tablist" aria-label="Simulations">
+<button type="button" role="tab" data-tab="boat" aria-selected="true">{{I:boat}}Boat energy and range</button>
+<button type="button" role="tab" data-tab="shadow" aria-selected="false">{{I:sun}}Roof rows and shadow</button>
+<button type="button" role="tab" data-tab="packs" aria-selected="false">{{I:package}}Packs and chargers</button>
+<button type="button" role="tab" data-tab="battery" aria-selected="false">{{I:battery}}Battery pack</button>
+<button type="button" role="tab" data-tab="econ" aria-selected="false">{{I:coins}}Business case</button>
+<button type="button" role="tab" data-tab="carbon" aria-selected="false">{{I:cloud}}Carbon saved</button>
+<button type="button" role="tab" data-tab="water" aria-selected="false">{{I:fish}}Clean water and fish</button>
+</div>
+<div class="lab-panel" id="panel-boat"><div class="lab-grid"><div class="lab-ctl" id="ctl-boat"></div><div class="lab-out" id="out-boat" aria-live="polite"></div></div><p class="srcline">Sources: {{S:T1,13,14,15,O1}}. Boat resistance and speed (ITTC line, FAO and BOBP boat data), plan figures.</p></div>
+<div class="lab-panel" id="panel-shadow" hidden><div class="lab-grid"><div class="lab-ctl" id="ctl-shadow"></div><div class="lab-out" id="out-shadow" aria-live="polite"></div></div><p class="srcline">Sources: {{S:49,54,O4}}. LONGi panel size, solar resource, site latitude.</p></div>
+<div class="lab-panel" id="panel-packs" hidden><div class="lab-grid"><div class="lab-ctl" id="ctl-packs"></div><div class="lab-out" id="out-packs" aria-live="polite"></div></div><p class="srcline">Sources: {{S:31,O1}}. Tariff hours, pack and charger counts.</p></div>
+<div class="lab-panel" id="panel-battery" hidden><div class="lab-grid"><div class="lab-ctl" id="ctl-battery"></div><div class="lab-out" id="out-battery" aria-live="polite"></div></div><p class="srcline">Sources: {{S:21,38,42,44,45,3,31,1,2,A1,O1}}. Pack and diesel prices, tariff, and generic assumptions.</p></div>
+<div class="lab-panel" id="panel-econ" hidden><div class="lab-grid"><div class="lab-ctl" id="ctl-econ"></div><div class="lab-out" id="out-econ" aria-live="polite"></div></div><p class="srcline">Sources: {{S:O1,1,2,26,30,63}}. Plan, diesel price, interviews and loan terms.</p></div>
+<div class="lab-panel" id="panel-carbon" hidden><div class="lab-grid"><div class="lab-ctl" id="ctl-carbon"></div><div class="lab-out" id="out-carbon" aria-live="polite"></div></div><p class="srcline">Sources: {{S:O1,25,L5,L6,L7}}. Plan, emission factors, battery and panel manufacturing footprints.</p></div>
+<div class="lab-panel" id="panel-water" hidden><div class="lab-grid"><div class="lab-ctl" id="ctl-water"></div><div class="lab-out" id="out-water" aria-live="polite"></div></div><p class="srcline">Sources: {{S:O1,L8,L9,L10,L11}}. Plan, diesel toxicity tests, oil input from boats, hilsa and river pollution. Oil-loss fractions are our assumptions {{S:A2}}.</p></div>
+
+<h3 style="margin-top:36px">The Python behind it</h3>
+<p class="lead" style="font-size:16px">Eight scripts in the repository run the same model on your own computer (Python 3.10 or newer, no extra packages). The browser version above was checked against them number by number: the biggest difference is one part in ten trillion.</p>
+<div class="scroll"><table class="sc"><thead><tr><th>Script</th><th>What it does</th><th>Run</th></tr></thead><tbody>
+<tr><td><code class="inl">simulations/boat_sim.py</code></td><td>Power, energy per km and range of the retrofitted boat, with and against the current, and a tidal day</td><td><code class="inl">python simulations/boat_sim.py</code></td></tr>
+<tr><td><code class="inl">simulations/station_shadow.py</code></td><td>Row-to-row shadow and the roof depth the array needs</td><td><code class="inl">python simulations/station_shadow.py</code></td></tr>
+<tr><td><code class="inl">simulations/pack_flow.py</code></td><td>Where every pack is through a day, and the charger load</td><td><code class="inl">python simulations/pack_flow.py</code></td></tr>
+<tr><td><code class="inl">simulations/battery_pack.py</code></td><td>Voltage, current and charge of the packs on the water, charging time, ageing and the cost of a kWh</td><td><code class="inl">python simulations/battery_pack.py</code></td></tr>
+<tr><td><code class="inl">model/ghat_model.py</code></td><td>The business case for one ghat, line for line as in the workbook</td><td><code class="inl">python model/ghat_model.py</code></td></tr>
+<tr><td><code class="inl">model/monte_carlo.py</code></td><td>10,000 random years of prices, tides and operating days</td><td><code class="inl">python model/monte_carlo.py</code></td></tr>
+<tr><td><code class="inl">model/limits.py</code></td><td>How far each input can move before the plan stops working</td><td><code class="inl">python model/limits.py</code></td></tr>
+<tr><td><code class="inl">model/irr_12yr.py</code></td><td>Twelve-year return on the investment</td><td><code class="inl">python model/irr_12yr.py</code></td></tr>
+</tbody></table></div>
+<p class="lab-note">The last two have no sliders here; their results are in the Numbers section. Open a script below to read it or copy it. Every script prints a PASS or FAIL line against the workbook, so a wrong edit shows up at once.</p>
+{{PYBLOCKS}}
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}.team div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+.team img{width:160px;height:160px;border-radius:18px;object-fit:cover;margin:0 auto 14px;display:block;border:1px solid var(--line);background:#fff}
+.team b{display:block;font-size:17px}.team em{display:block;font-style:normal;color:var(--teal);font-weight:600;font-size:14px;margin-top:2px}.team span{font-size:14px;color:var(--soft)}
+.awards{display:flex;flex-direction:column;gap:10px}.awards div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px}.awards b{font:700 17px 'Space Grotesk',sans-serif;color:var(--green)}
+@media (max-width:760px){.team{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="team"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--violet)">{{I:users}}</span><span>The team behind Shurjo Ghat</span></h2>
+<p class="lead">Three civil engineers from the Islamic University of Technology (IUT), working on clean energy for river communities.</p>
+<div class="team">
+<div><img src="{{IMG:sajid}}" alt="Portrait of Sheikh Sajidul Islam"><b>Sheikh Sajidul Islam</b><em>Team Lead</em><span>BSc Civil Engineering, IUT</span></div>
+<div><img src="{{IMG:lulu}}" alt="Portrait of Lulu Um Marzana in graduation cap and gown"><b>Lulu Um Marzana</b><em>Research and development</em><span>BSc Civil Engineering, IUT</span></div>
+<div><img src="{{IMG:naboni}}" alt="Portrait of Lamia Tabassum Naboni"><b>Lamia Tabassum Naboni</b><em>Pitch and communications</em><span>BSc Civil Engineering, IUT (final year)</span></div>
+</div>
+<div class="grid2" style="margin-top:36px">
+<figure><img class="zoom" src="{{IMG:champ}}" alt="The team on stage receiving the Champion cheque at Our Planet, Our Responsibility" style="aspect-ratio:16/9"><figcaption>Champions, Energy Transition: Our Planet, Our Responsibility Season 5</figcaption></figure>
+<div class="awards">
+<div><b>Champion {{S:O5}}</b><span>Energy Transition category, Our Planet, Our Responsibility Season 5 (ActionAid Bangladesh and The Daily Star), chosen from 240+ ideas</span></div>
+<div><b>2nd place</b><span>Renewable Energy category, Sfuron Sustainable Energy Idea Contest 2026 (SREDA)</span></div>
+<div><b>Fair participant</b><span>Innovation &amp; Technology Fair, Renewable Energy Festival 2026, BUET (ActionAid Bangladesh, JETnet-BD and BUET IESD), with the demonstration model. Certificate of Participation.</span></div>
+</div>
+</div>
+
+<div class="grid2" style="margin-top:36px">
+<figure><img class="zoom" src="{{IMG:handover}}" alt="Sheikh Sajidul Islam receiving the Sfuron 2nd Position award at Bangladesh Solar Expo 2026" loading="lazy" style="aspect-ratio:6/5"><figcaption>Sheikh Sajidul Islam receiving the Sfuron 2nd Position award, Bangladesh Solar Expo 2026</figcaption></figure>
+<figure><img class="zoom" src="{{IMG:naboni_award}}" alt="Lamia Tabassum Naboni receiving the Sfuron 2nd Position award and trophy on stage at Bangladesh Solar Expo 2026" loading="lazy" style="aspect-ratio:6/5;object-position:60% 40%"><figcaption>Lamia Tabassum Naboni receiving the Sfuron 2nd Position award and trophy, Bangladesh Solar Expo 2026</figcaption></figure>
+</div>
+
+<div class="grid2" style="margin-top:36px">
+<figure><img class="zoom" src="{{IMG:stage}}" alt="Finalists on stage at Bangladesh Solar Expo 2026 holding their awards, under the Sfuron contest banner" loading="lazy" style="aspect-ratio:3/2"><figcaption>Sfuron finalists on stage at Bangladesh Solar Expo 2026</figcaption></figure>
+<figure><img class="zoom" src="{{IMG:refest}}" alt="Certificate of Participation presented to Shurjo Ghat for the Innovation and Technology Fair at Renewable Energy Festival 2026" loading="lazy" style="aspect-ratio:3/2;object-fit:contain;background:#fff"><figcaption>Certificate of Participation, Innovation &amp; Technology Fair, Renewable Energy Festival 2026 (JETnet-BD, BUET IESD, ActionAid Bangladesh)</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#D5E5DA;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}footer strong{font:700 24px 'Space Grotesk',sans-serif;color:#F4F7F2}
+</style>
+<style>footer a{color:#F4D58D;text-decoration:underline}footer a:hover{color:#fff}</style>
+<footer class="band"><div class="wrap">
+<div><strong>Keep the boat. Change the fuel.</strong><p style="margin-top:6px">Pilot site: Hajirhat Bazar Ghat, Dumki, Patuakhali (Payra River). Grameen Shakti is a possible delivery partner (not yet contacted) {{S:60,61,62}}.</p></div>
+<p><a href="mailto:sajidulislam@iut-dhaka.edu">sajidulislam@iut-dhaka.edu</a> · <a href="tel:+8801767691944">+880 1767 691944</a><br>Code, data and drawings: <a href="https://github.com/Sajid-300/shurjo-ghat">github.com/Sajid-300/shurjo-ghat</a></p>
+</div></footer>
+
+<style>
+.sgrp{margin-top:26px}.sgrp h3{font-size:18px;color:var(--green)}.sgrp ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.sgrp li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.45;scroll-margin-top:70px}
+.sgrp li:target{outline:3px solid var(--amber)}.sn{font-weight:700;color:var(--teal);font-variant-numeric:tabular-nums}.sw{color:var(--soft)}.sgrp a{color:var(--teal);word-break:break-word}
+.cin{font-size:12.5px;color:var(--soft)}.cin a{font-weight:600;text-decoration:none}.cin.none{font-style:italic}.sgn{font-size:13px;color:var(--soft);margin:4px 0 0}
+#srcfilter{width:100%;max-width:420px;font:15px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-top:14px}
+</style>
+<section class="band" id="sources"><div class="wrap">
+<h2 class="ih"><span class="ib" style="--c:var(--green)">{{I:link}}</span><span>Sources and references</span></h2>
+<p class="lead">Every figure, chart, video and simulation above carries a small bracketed number. Click it to land here. Numbers 1 to 66 match the Sources sheet of the team's workbook. Letters mark the team's own materials (O), technical references (T), maps and open data (G) and assumptions made on this page (A). Government decisions come from national news and BSS. Market prices are shop listings, not supplier quotes.</p>
+<input id="srcfilter" type="search" placeholder="Filter the sources, for example diesel, BERC, LONGi" aria-label="Filter the sources">
+<p class="lab-note" id="srccount"></p>
+{{SOURCES}}
+</div></section>
+<script>document.addEventListener('DOMContentLoaded',function(){var f=document.getElementById('srcfilter'),c=document.getElementById('srccount'),li=[].slice.call(document.querySelectorAll('.sgrp li'));if(!f)return;function run(){var q=f.value.trim().toLowerCase(),n=0;li.forEach(function(x){var ok=!q||x.dataset.t.indexOf(q)>-1||x.id.toLowerCase().indexOf(q)>-1;x.style.display=ok?'':'none';if(ok)n++});[].slice.call(document.querySelectorAll('.sgrp')).forEach(function(g){g.style.display=[].some.call(g.querySelectorAll('li'),function(x){return x.style.display!=='none'})?'':'none'});c.textContent=q?n+' of '+li.length+' sources match.':li.length+' sources in all.'}f.addEventListener('input',run);run()});</script>
+
+<dialog id="lb" aria-label="Enlarged image"><img alt=""></dialog>
+<script>
+(function(){var d=document.getElementById('lb'),i=d.querySelector('img');
+document.addEventListener('click',function(e){var t=e.target;if(t.classList&&t.classList.contains('zoom')){i.src=t.src;i.alt=t.alt;if(d.showModal)d.showModal();}else if(t===d||t===i){d.close();}});})();
+</script>
+<style>{{INC:lab/viz.css}}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script>window.SG_MAP_DATA={divisions:{{JSON:lab/divisions.min.json}},rivers:{{JSON:lab/rivers_context.min.json}},ghats:{{JSON:lab/ghats.min.json}}};</script>
+<script>{{INC:lab/lab_core.js}}</script>
+<script>{{INC:lab/lab_ui.js}}</script>
+<script>{{INC:lab/viz.js}}</script>
+<script>{{INC:lab/map.js}}</script>
+</body>
+</html>

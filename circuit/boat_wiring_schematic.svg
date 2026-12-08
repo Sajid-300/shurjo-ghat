@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180" font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="0" y="0" width="1800" height="1180" fill="#ffffff"/>
+<rect x="12" y="12" width="1776" height="1156" fill="none" stroke="#1b1f24" stroke-width="2"/>
+<text x="36" y="56" font-size="28" fill="#1b1f24" text-anchor="start" font-weight="700">Shurjo Ghat | Boat retrofit wiring schematic (SG-E1b)</text>
+<text x="36" y="84" font-size="15" fill="#6b7280" text-anchor="start">Solar-hybrid country boat, 51.2 V LiFePO4 system. Design values from the Greenovation 2026 model; confirm all ratings with the supplier/installer before purchase.</text>
+<polyline points="380,520 1230,520" fill="none" stroke="#c0272d" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="380,560 1230,560" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+<text x="850" y="508" font-size="13" fill="#c0272d" text-anchor="start" font-weight="700">+ DC bus 51.2 V</text>
+<text x="620" y="582" font-size="13" fill="#1b1f24" text-anchor="start" font-weight="700">- DC bus</text>
+<rect x="40" y="150" width="220" height="200" rx="6" fill="#fff7e0" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="150.0" y="210.0" font-size="14" fill="#1b1f24" text-anchor="middle" font-weight="700">Canopy PV</text>
+<text x="150.0" y="227.0" font-size="13" fill="#1b1f24" text-anchor="middle">4 x 100 Wp in series</text>
+<text x="150.0" y="244.0" font-size="13" fill="#1b1f24" text-anchor="middle">Voc ~ 88 V, Vmp ~ 72 V</text>
+<text x="150.0" y="261.0" font-size="13" fill="#1b1f24" text-anchor="middle">Isc ~ 6.5 A</text>
+<text x="150.0" y="278.0" font-size="13" fill="#1b1f24" text-anchor="middle">2 x 2 on canopy,</text>
+<text x="150.0" y="295.0" font-size="13" fill="#1b1f24" text-anchor="middle">1.8 m above floor</text>
+<polyline points="260,215 330,215" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<text x="268" y="207" font-size="14" fill="#c0272d" text-anchor="start" font-weight="700">+</text>
+<polyline points="260,285 330,285" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<text x="268" y="305" font-size="16" fill="#1b1f24" text-anchor="start" font-weight="700">-</text>
+<text x="262" y="248" font-size="11" fill="#6b7280" text-anchor="start">4 mm² PV</text>
+<rect x="330" y="170" width="110" height="150" rx="6" fill="#f4f6f8" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="385.0" y="223.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">PV isolator</text>
+<text x="385.0" y="239.0" font-size="12" fill="#1b1f24" text-anchor="middle">2-pole DC,</text>
+<text x="385.0" y="255.0" font-size="12" fill="#1b1f24" text-anchor="middle">150 V rated</text>
+<text x="385.0" y="271.0" font-size="12" fill="#1b1f24" text-anchor="middle">10 A fuse</text>
+<polyline points="440,215 480,215" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="440,285 480,285" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<rect x="480" y="150" width="200" height="200" rx="6" fill="#e9f1fb" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="580.0" y="218.5" font-size="14" fill="#1b1f24" text-anchor="middle" font-weight="700">MPPT charge ctrl</text>
+<text x="580.0" y="235.5" font-size="13" fill="#1b1f24" text-anchor="middle">150 V PV input max</text>
+<text x="580.0" y="252.5" font-size="13" fill="#1b1f24" text-anchor="middle">48 V LFP profile</text>
+<text x="580.0" y="269.5" font-size="13" fill="#1b1f24" text-anchor="middle">&gt;= 20 A output</text>
+<text x="580.0" y="286.5" font-size="13" fill="#1b1f24" text-anchor="middle">(400 Wp / 51 V ~ 8 A)</text>
+<polyline points="540,350 540,520" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="540" cy="520" r="5" fill="#c0272d"/>
+<polyline points="580,350 580,560" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="580" cy="560" r="5" fill="#111111"/>
+<text x="594" y="372" font-size="11" fill="#6b7280" text-anchor="start">output 4 mm²</text>
+<rect x="730" y="120" width="520" height="260" rx="8" fill="#f2fbf4" stroke="#1c8a4a" stroke-width="2.2" stroke-dasharray="8 5"/>
+<text x="990" y="143" font-size="14" fill="#1c8a4a" text-anchor="middle" font-weight="700">Quick-lock cradle: 2 packs in parallel, swapped at the shop</text>
+<rect x="760" y="160" width="200" height="150" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="860.0" y="205.5" font-size="14" fill="#1b1f24" text-anchor="middle" font-weight="700">Pack A</text>
+<text x="860.0" y="222.5" font-size="12" fill="#1b1f24" text-anchor="middle">51.2 V 50 Ah LiFePO4</text>
+<text x="860.0" y="238.5" font-size="12" fill="#1b1f24" text-anchor="middle">2.56 kWh (16S)</text>
+<text x="860.0" y="254.5" font-size="12" fill="#1b1f24" text-anchor="middle">BMS 50 A continuous</text>
+<text x="860.0" y="270.5" font-size="12" fill="#1b1f24" text-anchor="middle">100 A for 10 s</text>
+<rect x="990" y="160" width="200" height="150" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1090.0" y="205.5" font-size="14" fill="#1b1f24" text-anchor="middle" font-weight="700">Pack B</text>
+<text x="1090.0" y="222.5" font-size="12" fill="#1b1f24" text-anchor="middle">51.2 V 50 Ah LiFePO4</text>
+<text x="1090.0" y="238.5" font-size="12" fill="#1b1f24" text-anchor="middle">2.56 kWh (16S)</text>
+<text x="1090.0" y="254.5" font-size="12" fill="#1b1f24" text-anchor="middle">BMS 50 A continuous</text>
+<text x="1090.0" y="270.5" font-size="12" fill="#1b1f24" text-anchor="middle">100 A for 10 s</text>
+<polyline points="820,310 820,340" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="813" y="341" width="14" height="28" fill="#fff" stroke="#1b1f24" stroke-width="1.8"/>
+<line x1="820" y1="341" x2="820" y2="369" stroke="#1b1f24" stroke-width="1.6"/>
+<polyline points="820,369 820,520" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="820" cy="520" r="5" fill="#c0272d"/>
+<text x="834" y="360" font-size="11" fill="#1b1f24" text-anchor="start">60 A fuse</text>
+<polyline points="1190,235 1210,235 1210,340" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="1203" y="341" width="14" height="28" fill="#fff" stroke="#1b1f24" stroke-width="1.8"/>
+<line x1="1210" y1="341" x2="1210" y2="369" stroke="#1b1f24" stroke-width="1.6"/>
+<polyline points="1210,369 1210,520" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<text x="1222" y="350" font-size="11" fill="#1b1f24" text-anchor="start">60 A</text>
+<text x="1222" y="364" font-size="11" fill="#1b1f24" text-anchor="start">fuse</text>
+<polyline points="900,310 900,398 1050,398 1050,310" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="975,398 975,425" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="975" cy="398" r="5" fill="#111111"/>
+<rect x="940" y="425" width="70" height="30" rx="6" fill="#ffffff" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="975.0" y="443.0" font-size="12" fill="#1b1f24" text-anchor="middle" font-weight="700">shunt</text>
+<polyline points="975,455 975,560" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="975" cy="560" r="5" fill="#111111"/>
+<text x="1020" y="445" font-size="11" fill="#6b7280" text-anchor="start">100 A / 75 mV</text>
+<circle cx="905" cy="440" r="13" fill="#fff" stroke="#1f5fbf" stroke-width="2"/>
+<text x="905" y="445" font-size="14" fill="#1f5fbf" text-anchor="middle" font-weight="700">S</text>
+<polyline points="420,520 420,600" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="420" cy="520" r="5" fill="#c0272d"/>
+<rect x="413" y="571" width="14" height="28" fill="#fff" stroke="#1b1f24" stroke-width="1.8"/>
+<line x1="420" y1="571" x2="420" y2="599" stroke="#1b1f24" stroke-width="1.6"/>
+<text x="432" y="580" font-size="11" fill="#1b1f24" text-anchor="start">5 A</text>
+<polyline points="460,560 460,650" fill="none" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="460" cy="560" r="5" fill="#111111"/>
+<polyline points="420,600 420,650" fill="none" stroke="#c0272d" stroke-width="3" stroke-linejoin="round"/>
+<rect x="380" y="650" width="200" height="100" rx="6" fill="#eaf7ee" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="480.0" y="685.5" font-size="14" fill="#1b1f24" text-anchor="middle" font-weight="700">DC-DC converter</text>
+<text x="480.0" y="702.5" font-size="13" fill="#1b1f24" text-anchor="middle">51.2 V -&gt; 12 V</text>
+<text x="480.0" y="719.5" font-size="13" fill="#1b1f24" text-anchor="middle">10 A, isolated</text>
+<polyline points="580,680 1000,680" fill="none" stroke="#1c8a4a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="580,720 1000,720" fill="none" stroke="#35523f" stroke-width="3" stroke-linejoin="round"/>
+<text x="1010" y="685" font-size="12" fill="#1c8a4a" text-anchor="start" font-weight="700">+12 V</text>
+<text x="1010" y="725" font-size="12" fill="#35523f" text-anchor="start" font-weight="700">0 V</text>
+<polyline points="620,680 620,790" fill="none" stroke="#1c8a4a" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="620" cy="680" r="5" fill="#1c8a4a"/>
+<polyline points="645,720 645,790" fill="none" stroke="#35523f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="645" cy="720" r="5" fill="#35523f"/>
+<rect x="600" y="790" width="140" height="80" rx="6" fill="#f4f6f8" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="670.0" y="816.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">ESP32 logger</text>
+<text x="670.0" y="832.0" font-size="12" fill="#1b1f24" text-anchor="middle">V, I (shunt), GPS</text>
+<text x="670.0" y="848.0" font-size="12" fill="#1b1f24" text-anchor="middle">tag, 4G uplink</text>
+<polyline points="800,680 800,790" fill="none" stroke="#1c8a4a" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="800" cy="680" r="5" fill="#1c8a4a"/>
+<polyline points="825,720 825,790" fill="none" stroke="#35523f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="825" cy="720" r="5" fill="#35523f"/>
+<rect x="780" y="790" width="120" height="80" rx="6" fill="#f4f6f8" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="840.0" y="824.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">GPS + 4G</text>
+<text x="840.0" y="840.0" font-size="12" fill="#1b1f24" text-anchor="middle">modem</text>
+<polyline points="940,680 940,790" fill="none" stroke="#1c8a4a" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="940" cy="680" r="5" fill="#1c8a4a"/>
+<polyline points="965,720 965,790" fill="none" stroke="#35523f" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="965" cy="720" r="5" fill="#35523f"/>
+<rect x="920" y="790" width="150" height="80" rx="6" fill="#f4f6f8" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="995.0" y="816.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">Nav lights,</text>
+<text x="995.0" y="832.0" font-size="12" fill="#1b1f24" text-anchor="middle">bilge pump,</text>
+<text x="995.0" y="848.0" font-size="12" fill="#1b1f24" text-anchor="middle">USB charging</text>
+<circle cx="660" cy="773" r="13" fill="#fff" stroke="#1f5fbf" stroke-width="2"/>
+<text x="660" y="778" font-size="14" fill="#1f5fbf" text-anchor="middle" font-weight="700">S</text>
+<polyline points="660,786 660,790" fill="none" stroke="#1f5fbf" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<text x="690" y="778" font-size="11" fill="#1f5fbf" text-anchor="start">shunt sense</text>
+<polyline points="1035,520 1035,612" fill="none" stroke="#c0272d" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="1035" cy="520" r="5" fill="#c0272d"/>
+<rect x="1010" y="590" width="90" height="44" rx="6" fill="#fff" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1055.0" y="606.0" font-size="12" fill="#1b1f24" text-anchor="middle" font-weight="700">Main DC</text>
+<text x="1055.0" y="621.0" font-size="11" fill="#1b1f24" text-anchor="middle">breaker 50 A</text>
+<polyline points="1100,612 1160,612" fill="none" stroke="#c0272d" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1125,560 1125,720" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="1125" cy="560" r="5" fill="#111111"/>
+<polyline points="1125,720 1160,720" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+<text x="1044" y="660" font-size="11" fill="#6b7280" text-anchor="start">16 mm²</text>
+<rect x="1160" y="570" width="150" height="190" rx="6" fill="#fdf0e6" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1235.0" y="635.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">Key isolator</text>
+<text x="1235.0" y="651.0" font-size="12" fill="#1b1f24" text-anchor="middle">+ pre-charge</text>
+<text x="1235.0" y="667.0" font-size="12" fill="#1b1f24" text-anchor="middle">resistor</text>
+<text x="1235.0" y="683.0" font-size="12" fill="#1b1f24" text-anchor="middle">(limits inrush</text>
+<text x="1235.0" y="699.0" font-size="12" fill="#1b1f24" text-anchor="middle">to controller)</text>
+<polyline points="1310,612 1350,612" fill="none" stroke="#c0272d" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="1310,720 1350,720" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+<rect x="1350" y="540" width="170" height="240" rx="6" fill="#e9f1fb" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1435.0" y="630.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">BLDC controller</text>
+<text x="1435.0" y="646.0" font-size="12" fill="#1b1f24" text-anchor="middle">48-60 V class</text>
+<text x="1435.0" y="662.0" font-size="12" fill="#1b1f24" text-anchor="middle">45 A limit</text>
+<text x="1435.0" y="678.0" font-size="12" fill="#1b1f24" text-anchor="middle">44 V low-volt cut-off</text>
+<text x="1435.0" y="694.0" font-size="12" fill="#1b1f24" text-anchor="middle">regen off</text>
+<rect x="1580" y="570" width="170" height="190" rx="6" fill="#f4f6f8" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1665.0" y="635.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">BLDC motor</text>
+<text x="1665.0" y="651.0" font-size="12" fill="#1b1f24" text-anchor="middle">2 kW, belt</text>
+<text x="1665.0" y="667.0" font-size="12" fill="#1b1f24" text-anchor="middle">reduction</text>
+<text x="1665.0" y="683.0" font-size="12" fill="#1b1f24" text-anchor="middle">to long-tail</text>
+<text x="1665.0" y="699.0" font-size="12" fill="#1b1f24" text-anchor="middle">SS316 leg</text>
+<polyline points="1520,620 1580,620" fill="none" stroke="#7a4b00" stroke-width="4" stroke-linejoin="round"/>
+<text x="1534" y="615" font-size="11" fill="#1b1f24" text-anchor="start" font-weight="700">U</text>
+<polyline points="1520,660 1580,660" fill="none" stroke="#7a4b00" stroke-width="4" stroke-linejoin="round"/>
+<text x="1534" y="655" font-size="11" fill="#1b1f24" text-anchor="start" font-weight="700">V</text>
+<polyline points="1520,700 1580,700" fill="none" stroke="#7a4b00" stroke-width="4" stroke-linejoin="round"/>
+<text x="1534" y="695" font-size="11" fill="#1b1f24" text-anchor="start" font-weight="700">W</text>
+<text x="1523" y="782" font-size="11" fill="#6b7280" text-anchor="start">phase 10 mm²</text>
+<polyline points="1520,745 1580,745" fill="none" stroke="#1f5fbf" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="1522" y="737" font-size="11" fill="#1f5fbf" text-anchor="start">Hall</text>
+<rect x="1350" y="850" width="170" height="100" rx="6" fill="#fff" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1435.0" y="886.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">Helm console</text>
+<text x="1435.0" y="902.0" font-size="12" fill="#1b1f24" text-anchor="middle">throttle, F/R switch,</text>
+<text x="1435.0" y="918.0" font-size="12" fill="#1b1f24" text-anchor="middle">key, E-stop</text>
+<polyline points="1435,850 1435,780" fill="none" stroke="#1f5fbf" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="1445" y="820" font-size="11" fill="#1f5fbf" text-anchor="start">signal</text>
+<rect x="1580" y="850" width="170" height="100" rx="6" fill="#fff" stroke="#1b1f24" stroke-width="1.8"/>
+<text x="1665.0" y="886.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">3-blade prop</text>
+<text x="1665.0" y="902.0" font-size="12" fill="#1b1f24" text-anchor="middle">SS316 leg, port side</text>
+<text x="1665.0" y="918.0" font-size="12" fill="#1b1f24" text-anchor="middle">of stern beam</text>
+<polyline points="1665,760 1665,850" fill="none" stroke="#6b7280" stroke-width="4" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<text x="1675" y="810" font-size="11" fill="#6b7280" text-anchor="start">shaft</text>
+<rect x="40" y="940" width="330" height="110" rx="6" fill="#f3f3f3" stroke="#1b1f24" stroke-width="1.8" stroke-dasharray="8 5"/>
+<text x="205.0" y="965.0" font-size="13" fill="#1b1f24" text-anchor="middle" font-weight="700">Diesel 10-12 HP long-tail</text>
+<text x="205.0" y="981.0" font-size="12" fill="#1b1f24" text-anchor="middle">retained as backup</text>
+<text x="205.0" y="997.0" font-size="12" fill="#1b1f24" text-anchor="middle">Mechanical only: own stern leg,</text>
+<text x="205.0" y="1013.0" font-size="12" fill="#1b1f24" text-anchor="middle">own start and fuel system.</text>
+<text x="205.0" y="1029.0" font-size="12" fill="#1b1f24" text-anchor="middle">No link to the 51.2 V system.</text>
+<rect x="440" y="930" width="880" height="150" rx="6" fill="#fff" stroke="#1b1f24" stroke-width="1.2"/>
+<text x="454" y="954" font-size="14" fill="#1b1f24" text-anchor="start" font-weight="700">Legend and notes</text>
+<polyline points="454,974 494,974" fill="none" stroke="#c0272d" stroke-width="4" stroke-linejoin="round"/>
+<text x="502" y="979" font-size="12" fill="#1b1f24" text-anchor="start">+ 51.2 V</text>
+<polyline points="590,974 630,974" fill="none" stroke="#111111" stroke-width="4" stroke-linejoin="round"/>
+<text x="638" y="979" font-size="12" fill="#1b1f24" text-anchor="start">- / 0 V</text>
+<polyline points="710,974 750,974" fill="none" stroke="#1c8a4a" stroke-width="4" stroke-linejoin="round"/>
+<text x="758" y="979" font-size="12" fill="#1b1f24" text-anchor="start">12 V</text>
+<polyline points="820,974 860,974" fill="none" stroke="#1f5fbf" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 3"/>
+<text x="868" y="979" font-size="12" fill="#1b1f24" text-anchor="start">signal / sense</text>
+<polyline points="980,974 1020,974" fill="none" stroke="#7a4b00" stroke-width="4" stroke-linejoin="round"/>
+<text x="1028" y="979" font-size="12" fill="#1b1f24" text-anchor="start">3-phase motor</text>
+<circle cx="1200" cy="974" r="5" fill="#111111"/>
+<text x="1212" y="979" font-size="12" fill="#1b1f24" text-anchor="start">junction</text>
+<text x="454" y="1004" font-size="12" fill="#1b1f24" text-anchor="start">Crossing wires with no dot are not connected. Tags S / S join the shunt to the logger.</text>
+<text x="454" y="1021" font-size="12" fill="#1b1f24" text-anchor="start">Cable sizes (design): 16 mm² main DC, 4 mm² solar and MPPT output, 10 mm² motor phase leads.</text>
+<text x="454" y="1038" font-size="12" fill="#1b1f24" text-anchor="start">Fuse and breaker values are design values: 60 A per pack, 50 A main (just above the 45 A controller limit).</text>
+<text x="454" y="1055" font-size="12" fill="#1b1f24" text-anchor="start">No third pack. Each pack's own BMS protects cells; the controller cut-off at 44 V stops deep discharge before the BMS acts.</text>
+<text x="454" y="1072" font-size="12" fill="#1b1f24" text-anchor="start">Concept drawing for the competition entry. Not an installation drawing; a marine electrician must size and certify the final build.</text>
+<text x="1764" y="1150" font-size="12" fill="#6b7280" text-anchor="end">SG-E1b | Rev 6 Dec 2026 | Shurjo Ghat, National Greenovation Challenge 2026</text>
+</svg>

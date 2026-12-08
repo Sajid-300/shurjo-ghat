@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+*.aprx
+*.gdb/
+*.mpkx
+gis/out/*.mpkx
+*.npy
